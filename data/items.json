@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T18:17:53.751014+00:00",
- "count": 4729,
+ "generated_at": "2026-12-19T06:47:06.257489+00:00",
+ "count": 4688,
  "items": [
   {
    "id": "c7911a7a983e36c0281bbb25550d496df7511427",
@@ -15,6 +15,450 @@
    "author": null,
    "published_at": "2026-12-25T15:36:04+00:00",
    "fetched_at": "2026-12-09T13:20:17.211309+00:00",
+   "tags": []
+  },
+  {
+   "id": "4d46cb8e1fbaed28902bd3009b2a3e23cc2294fd",
+   "source": "tennis-majors",
+   "source_name": "Tennis Majors",
+   "sport": "tennis",
+   "sports_ok": true,
+   "url": "https://www.tennismajors.com/others-news/davis-cup-news/december-19-1987-india-the-upstart-is-thwarted-by-sweden-in-unlikely-davis-cup-final-313121.html",
+   "title": "December 19, 1987: Sweden triumph over upstarts India in unlikely Davis Cup final",
+   "summary": "India were pushing for a Davis Cup upset for the ages in 1987, but big bad Sweden stepped in to restore order in the final",
+   "summary_method": "feed",
+   "author": "Alexandre Sokolowski",
+   "published_at": "2026-12-19T11:36:21+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": []
+  },
+  {
+   "id": "589d1b335837c7623160de6b1e47ee2e5f4a6e6b",
+   "source": "sportstar-cricket",
+   "source_name": "Sportstar",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://sportstar.thehindu.com/cricket/domestic/vijay-hazare-trophy-2026-27-round-3-live-updates-scores-highlights/article71833975.ece",
+   "title": "Vijay Hazare Trophy 2026-27 Round 3 LIVE updates: Pant among the runs for Delhi, Sai Sudharsan falls for a duck",
+   "summary": "VHT 2026-27: Catch all of the live updates from the third round of the Vijay Hazare Trophy 2026-27 being played on December 19.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-19T06:40:07+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": []
+  },
+  {
+   "id": "bbf57f85b6054ee1fbe17ab432a6905b1935d3ab",
+   "source": "crictracker",
+   "source_name": "CricTracker",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.crictracker.com/cricket-news/virat-kohli-offered-a-staggering-462-crore-psl-contract-by-hyderabad-kingsmen-owner-1094/",
+   "title": "Virat Kohli offered a staggering ₹462 crore PSL contract by Hyderabad Kingsmen owner",
+   "summary": "Hyderabad Kingsmen owner Fawad Sarwar extended a hypothetical three-year Pakistan Super League contract worth USD 50 million to Virat Kohli.",
+   "summary_method": "feed",
+   "author": "crictrackerstaff",
+   "published_at": "2026-12-19T06:36:09+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": [
+    "kohli"
+   ]
+  },
+  {
+   "id": "e9d00d0e84209976ab41cb36f549e9c24e8c34c4",
+   "source": "crictracker",
+   "source_name": "CricTracker",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.crictracker.com/cricket-news/matheesha-pathirana-ticks-neither-box-sadagoppan-ramesh-questions-mis-28-crore-bid-for-sri-lankan-seamer/",
+   "title": "'Matheesha Pathirana ticks neither box' – Sadagoppan Ramesh questions MI's ₹28 crore bid for Sri Lankan seamer",
+   "summary": "Former Indian batter Sadagoppan Ramesh has raised concerns over Mumbai Indians' record IPL auction purchase, citing injury history and venue challenges.",
+   "summary_method": "feed",
+   "author": "crictrackerstaff",
+   "published_at": "2026-12-19T06:31:21+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": [
+    "batter"
+   ]
+  },
+  {
+   "id": "834b767b5a764795c51d9eb51016b6f01d23d0eb",
+   "source": "bbc-football",
+   "source_name": "BBC Sport",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss",
+   "title": "Who am I? Plus today's other quizzes",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-19T06:30:52+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": []
+  },
+  {
+   "id": "5c940e46cc453f1aa5efb7a7c2a1990782193f08",
+   "source": "crictracker",
+   "source_name": "CricTracker",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.crictracker.com/cricket-news/watch-zuhaib-zubair-pulls-off-stunning-catch-to-dismiss-heinrich-klaasen-3629/",
+   "title": "[WATCH] Zuhaib Zubair pulls off stunning catch to dismiss Heinrich Klaasen",
+   "summary": "Muhammad Zuhaib sprinted to deep square leg and pouched a one-handed catch near the boundary to dismiss Gulf Giants captain Heinrich Klaasen off Luke Wood's bowling in Sharjah.",
+   "summary_method": "feed",
+   "author": "crictrackerstaff",
+   "published_at": "2026-12-19T06:20:32+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": []
+  },
+  {
+   "id": "36fd3d7721e96ccee61bb1f89adb674ede7ab5a3",
+   "source": "bbc-football",
+   "source_name": "BBC Sport",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
+   "title": "The people in football with a mission to save lives",
+   "summary": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-19T06:18:18+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": [
+    "football",
+    "premier league"
+   ]
+  },
+  {
+   "id": "91b5cae90a77cd83a7ac41c6c89cbabd214640ad",
+   "source": "crictracker",
+   "source_name": "CricTracker",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.crictracker.com/cricket-news/owen-and-meredith-likely-to-miss-rest-of-bbl-2026-27-through-injury/",
+   "title": "Owen and Meredith likely to miss rest of BBL 2026-27 through injury",
+   "summary": "Both Hobart Hurricanes players were hurt in the opening match against Brisbane Heat on December 17, with surgery a possibility for at least one of them.",
+   "summary_method": "feed",
+   "author": "pranav_ranjith",
+   "published_at": "2026-12-19T06:16:59+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": []
+  },
+  {
+   "id": "fc5e955b937a60c1f827f5b314db9f3859e39841",
+   "source": "crictracker",
+   "source_name": "CricTracker",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.crictracker.com/cricket-appeal/5-biggest-controversies-that-shook-the-cricket-world-in-2026/",
+   "title": "5 Biggest Controversies That Shook the Cricket World in 2026",
+   "summary": "From Bangladesh's World Cup exit to a disputed catch in the IPL final, 2026 produced some of the most heated moments in recent cricket history.",
+   "summary_method": "feed",
+   "author": "adreejkumarmitra",
+   "published_at": "2026-12-19T05:41:25+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": [
+    "cricket"
+   ]
+  },
+  {
+   "id": "8ab5f863cf6b408f5e2ae4db063cb5c58f219f64",
+   "source": "crictracker",
+   "source_name": "CricTracker",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.crictracker.com/cricket-news/middlesex-fined-40000-after-former-chief-executive-andrew-cornish-found-guilty-of-misconduct-9888/",
+   "title": "Middlesex fined £40,000 after former chief executive Andrew Cornish found guilty of misconduct",
+   "summary": "The Cricket Regulator tribunal found Andrew Cornish guilty on two counts of misconduct toward female staff members, resulting in a £5,000 personal fine and a three-month suspension.",
+   "summary_method": "feed",
+   "author": "pranav_ranjith",
+   "published_at": "2026-12-19T05:38:59+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": [
+    "cricket"
+   ]
+  },
+  {
+   "id": "9cc00339c7dc6fa215ec639dbfd934307c56ebf1",
+   "source": "espncricinfo",
+   "source_name": "ESPNcricinfo",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.cricinfo.com/ci/content/story/1567624.html?ex_cid=OTC-RSS",
+   "title": "Head hits fifth Adelaide century but Nathan Smith keeps Test in the balance",
+   "summary": "At tea on day three, Australia were seven down and trailed by 94 runs",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-19T05:35:40+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": []
+  },
+  {
+   "id": "b2c18d7752a10d93de27d8ac4707d5825aec8086",
+   "source": "crictracker",
+   "source_name": "CricTracker",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.crictracker.com/cricket-news/watch-did-sunil-gavaskar-take-a-dig-at-gautam-gambhir-pocket-gesture-goes-viral-1316/",
+   "title": "[WATCH] Did Sunil Gavaskar take a dig at Gautam Gambhir? Pocket gesture goes viral",
+   "summary": "A clip from India's second ODI against Sri Lanka has divided social media, with fans debating whether Sunil Gavaskar's pocket gesture was a dig at head coach Gautam Gambhir.",
+   "summary_method": "feed",
+   "author": "vishal_jagtap",
+   "published_at": "2026-12-19T05:30:53+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": []
+  },
+  {
+   "id": "fb2ac72cf057b47a851f762b5cef0eb3d392225d",
+   "source": "last-word-tennis",
+   "source_name": "Last Word On Tennis",
+   "sport": "tennis",
+   "sports_ok": true,
+   "url": "https://lastwordonsports.com/tennis/2026/12/19/ekaterina-alexandrova-2026/",
+   "title": "Ekaterina Alexandrova’s 2026 season: A difficult follow-up to her career-best year",
+   "summary": "Ekaterina Alexandrova entered the 2026 season with a clear goal in mind: build upon the best season of her career. Her first significant result came in Abu Dhabi where she made the final of the WTA 500 event.",
+   "summary_method": "extract",
+   "author": "Jack Beatnik",
+   "published_at": "2026-12-19T05:27:00+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": []
+  },
+  {
+   "id": "8dd4a99474979f68205a399fb17b420e89e40fdf",
+   "source": "last-word-tennis",
+   "source_name": "Last Word On Tennis",
+   "sport": "tennis",
+   "sports_ok": true,
+   "url": "https://lastwordonsports.com/tennis/2026/12/19/alex-de-minaurs-2026-highlights/",
+   "title": "Alex De Minaur’s 2026 Season: Highlights and Lowlights",
+   "summary": "Alex De Minaur, of Australia, returns to Arthur Fils, of France, at the Cincinnati Open at the Lindner Family Tennis Center in Mason, Ohio, on Wednesday, August 19, 2026.",
+   "summary_method": "feed",
+   "author": "Coby Spratte",
+   "published_at": "2026-12-19T05:14:48+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": [
+    "tennis"
+   ]
+  },
+  {
+   "id": "7171c00c1081cc33cb592c4fe6d1a0a13d89d6fa",
+   "source": "crictracker",
+   "source_name": "CricTracker",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.crictracker.com/cricket-news/its-phenomenal-sonny-baker-opens-up-on-ipl-2027-move-after-24-crore-delhi-capitals-deal-7378/",
+   "title": "‘It's phenomenal’ - Sonny Baker opens up on IPL 2027 move after ₹24 crore Delhi Capitals deal",
+   "summary": "The 23-year-old England seamer was bought by Delhi Capitals for INR 24 crore at the IPL 2027 auction, becoming the most expensive English player in the tournament's history.",
+   "summary_method": "feed",
+   "author": "crictrackerstaff",
+   "published_at": "2026-12-19T05:11:09+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": []
+  },
+  {
+   "id": "22761c3ac4942bb438406d71e8ebac166e5a8c27",
+   "source": "last-word-tennis",
+   "source_name": "Last Word On Tennis",
+   "sport": "tennis",
+   "sports_ok": true,
+   "url": "https://lastwordonsports.com/tennis/2026/12/19/anastasia-potapova-detour/",
+   "title": "Anastasia Potapova’s Russian detour sparks an Austrian political storm",
+   "summary": "Anastasia Potapova has not too long ago chosen to represent Austria instead of Russia but her recent moves have brought her at the forefront of a political storm in Austria due to her choices to play some exhibitions in Russia along with what she said while being there. In order to play for Austria in the Billie Jean King Cup in the future she would need a “release” from the Russian Tennis Federation which she hasn’t obtained yet.",
+   "summary_method": "extract",
+   "author": "Jack Beatnik",
+   "published_at": "2026-12-19T05:06:38+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": []
+  },
+  {
+   "id": "1f73228f599f42f3d22492ecde4218e8816fb89e",
+   "source": "espncricinfo",
+   "source_name": "ESPNcricinfo",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.cricinfo.com/ci/content/story/1567632.html?ex_cid=OTC-RSS",
+   "title": "Owen and Meredith likely to miss rest of the BBL through injury",
+   "summary": "Mitchell Owen suffered an ankle injury while Riley Meredith injured his shoulder during Hobart Hurricanes' first BBL game of the season, against Brisbane Heat",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-19T05:00:29+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": []
+  },
+  {
+   "id": "f15168784c4c70d52ea6d515fcb6658ec29aa2b9",
+   "source": "sportstar-cricket",
+   "source_name": "Sportstar",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://sportstar.thehindu.com/cricket/australia-vs-new-zealand-2nd-test-day-3-live-score-highlights-updates/article71833940.ece",
+   "title": "AUS vs NZ 2nd Test Day 3, LIVE score: Latest updates, ball-by-ball commentary",
+   "summary": "AUS vs NZ: Catch all of the live updates and highlights from Day 3 of the second Test between Australia and New Zealand in Adelaide.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-19T02:00:55+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": []
+  },
+  {
+   "id": "418d0a03acfef142b1792cd0392767b007a39219",
+   "source": "skysports-football",
+   "source_name": "Sky Sports",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.skysports.com/football/news/11095/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
+   "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
+   "summary": "The top stories and transfer rumours from Saturday's newspapers",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-18T23:18:00+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": []
+  },
+  {
+   "id": "f222455ab03458b5eed1ab9cdc067d595c70a6a9",
+   "source": "skysports-football",
+   "source_name": "Sky Sports",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.skysports.com/football/west-bromwich-albion-vs-sheffield-united/report/560760",
+   "title": "West Brom beat lacklustre Sheff Utd to go third",
+   "summary": "West Brom moved level on points with Championship leaders Middlesbrough and Wolves with a 2-0 win over lacklustre Sheffield United at the Hawthorns.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-18T22:00:00+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": []
+  },
+  {
+   "id": "c332ed86878a9d40b0553ab57c61f7fe4839152d",
+   "source": "bbc-football",
+   "source_name": "BBC Sport",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss",
+   "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
+   "summary": "Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-18T21:46:09+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": [
+    "bundesliga",
+    "bayern munich"
+   ]
+  },
+  {
+   "id": "e3624813e5bfaa5295aa68c5c600818c5ee8f4b0",
+   "source": "bbc-football",
+   "source_name": "BBC Sport",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&at_campaign=rss",
+   "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
+   "summary": "Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-18T21:17:26+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": []
+  },
+  {
+   "id": "63102168f9f73275ac1a36742efab02e07afcb07",
+   "source": "bbc-football",
+   "source_name": "BBC Sport",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss",
+   "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+   "summary": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-18T20:53:24+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": [
+    "serie a",
+    "liverpool",
+    "real madrid"
+   ]
+  },
+  {
+   "id": "233989553d43a3c25e7c6489dda04f6e428da00b",
+   "source": "bbc-football",
+   "source_name": "BBC Sport",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
+   "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+   "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-18T20:14:31+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": []
+  },
+  {
+   "id": "34d97d54745ce020458546fdf515714d2057d90f",
+   "source": "bbc-cricket",
+   "source_name": "BBC Sport",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
+   "title": "A day later, England show glimpses of new era",
+   "summary": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-18T19:41:25+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": [
+    "joe root"
+   ]
+  },
+  {
+   "id": "98b09243c8e0dfaff9d916df8bbcdbf393492426",
+   "source": "the-race",
+   "source_name": "The Race",
+   "sport": "f1",
+   "sports_ok": true,
+   "url": "https://www.the-race.com/formula-1/cadillac-f1-2030-engine-factory-opens-in-us/",
+   "title": "Cadillac F1 2030 engine factory opens in US",
+   "summary": "The new headquarters that will build General Motors’ works Formula 1 engine for the Cadillac team for 2030 has been officially opened",
+   "summary_method": "feed",
+   "author": "Scott Mitchell-Malm",
+   "published_at": "2026-12-18T19:00:09+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": [
+    "formula 1"
+   ]
+  },
+  {
+   "id": "f31042df3a60f35ff8eccf0e1e8a79d79acd3e84",
+   "source": "skysports-football",
+   "source_name": "Sky Sports",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.skysports.com/football/live-blog/11095/13429187/scottish-football-var-review-scottish-premiership-league-cup-scottish-cup-decisions-analysed",
+   "title": "VAR Review: Were penalties involving Rangers, Hibs, Celtic, Hearts & more right?",
+   "summary": "",
+   "summary_method": "stub",
+   "author": null,
+   "published_at": "2026-12-18T19:00:00+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": []
+  },
+  {
+   "id": "7cc6475002eb4525fb7a27f39f8db88eee3de93a",
+   "source": "espncricinfo",
+   "source_name": "ESPNcricinfo",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.cricinfo.com/ci/content/story/1567607.html?ex_cid=OTC-RSS",
+   "title": "Middlesex fined after former chief executive found guilty of misconduct",
+   "summary": "Andrew Cornish was \"overly familiar and flirtatious\", suggested junior employees could \"sit on his lap\"",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-18T18:23:50+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
    "tags": []
   },
   {
@@ -164,6 +608,23 @@
    "tags": []
   },
   {
+   "id": "43b981e87dc3603407e097dd66dd7175811fe6f5",
+   "source": "bbc-cricket",
+   "source_name": "BBC Sport",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sounds/play/p0pv1m2y?at_medium=RSS&at_campaign=rss",
+   "title": "Test Match Special Podcast",
+   "summary": "Sonny Baker reacts to his electrifying spell at The Wanderers against South Africa.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-18T17:12:00+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": [
+    "test match"
+   ]
+  },
+  {
    "id": "3e2fd82b015acd159c4c53de4a6b80a9544c85b7",
    "source": "sportstar-cricket",
    "source_name": "Sportstar",
@@ -208,6 +669,23 @@
    "fetched_at": "2026-12-18T18:17:00.334304+00:00",
    "tags": [
     "arsenal"
+   ]
+  },
+  {
+   "id": "f124abfb74ac9a666e7822acfa6c1b9452563e5a",
+   "source": "bbc-f1",
+   "source_name": "BBC Sport",
+   "sport": "f1",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0036nkn?at_medium=RSS&at_campaign=rss",
+   "title": "The Chequered Flag Podcast",
+   "summary": "The Chequered Flag team look back on a historic 2026 Formula 1 season.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-18T17:00:00+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": [
+    "formula 1"
    ]
   },
   {
@@ -590,6 +1068,21 @@
    "tags": [
     "cricket"
    ]
+  },
+  {
+   "id": "f9c8ae2d9a78129f7103de2520ca2d5e7c110b5b",
+   "source": "sportstar-cricket",
+   "source_name": "Sportstar",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://sportstar.thehindu.com/cricket/india-vs-sri-lanka-third-odi-live-streaming-venue-match-toss-time-squads/article71831550.ece",
+   "title": "India vs Sri Lanka, 3rd ODI LIVE streaming info: When, where to watch IND vs SL match?",
+   "summary": "Here is everything you need to know about the India vs Sri Lanka third ODI.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-18T13:36:05+00:00",
+   "fetched_at": "2026-12-19T06:46:20.437781+00:00",
+   "tags": []
   },
   {
    "id": "bc8b6e58cf378114fbe5f3e4846c2b0bd68c58bc",
@@ -76090,1212 +76583,6 @@
    "tags": [
     "tennis"
    ]
-  },
-  {
-   "id": "1c76d32eea5fce4831225749430bbd107a36c795",
-   "source": "sportstar-cricket",
-   "source_name": "Sportstar",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://sportstar.thehindu.com/cricket/india-vs-new-zealand-1st-test-day-1-henry-nicholls-century-glenn-phillips/article71718847.ece",
-   "title": "India vs New Zealand, 1st Test Day 1: Nicholls century, Phillips’ unbeaten 94 put NZ on top",
-   "summary": "Riding on Nicholls’ unbeaten 113 (221b, 14x4) and Phillips’ 94 not out (182b, 13x4), New Zealand finished the day at 243 for five.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-19T06:36:28+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": []
-  },
-  {
-   "id": "991479f6f71a410730ad8ef6b91676dc2028f772",
-   "source": "racefans",
-   "source_name": "RaceFans",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.racefans.net/2026/11/19/sainz-wont-tolerate-being-a-test-driver-on-grand-prix-weekends-for-long/",
-   "title": "Sainz won’t tolerate “being a test driver on grand prix weekends” for long | Formula 1",
-   "summary": "Carlos Sainz Jnr said this has been his first season where even a perfect performance is unlikely to result in a points finish.",
-   "summary_method": "feed",
-   "author": "Keith Collantine",
-   "published_at": "2026-11-19T06:35:51+00:00",
-   "fetched_at": "2026-11-19T21:43:06.046027+00:00",
-   "tags": [
-    "formula 1",
-    "grand prix"
-   ]
-  },
-  {
-   "id": "f8287557bd95cb7de643aac1bd01f573cdc5670c",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/c61wrqr7l1d8o?at_medium=RSS&at_campaign=rss",
-   "title": "Vote for the first BBC Men's Footballer of the Year",
-   "summary": "Jude Bellingham, Harry Kane, Kylian Mbappe, Rodri and Lamine Yamal are shortlisted for the BBC's Men's Footballer of the Year award.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-19T06:30:04+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "mbappe"
-   ]
-  },
-  {
-   "id": "8998357ec3c2e93b24dcc3e9c33ff1e08f746d7d",
-   "source": "racefans",
-   "source_name": "RaceFans",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.racefans.net/2026/11/19/russell-explains-why-he-chose-not-to-use-mercedes-turbo-upgrade-in-las-vegas/",
-   "title": "Russell explains why he chose not to use Mercedes’ turbo upgrade in Las Vegas | Formula 1",
-   "summary": "George Russell isn't using Mercedes' new turbo this weekend because he would have to take another grid penalty.",
-   "summary_method": "feed",
-   "author": "Keith Collantine",
-   "published_at": "2026-11-19T06:21:26+00:00",
-   "fetched_at": "2026-11-19T21:43:06.046027+00:00",
-   "tags": [
-    "formula 1",
-    "george russell"
-   ]
-  },
-  {
-   "id": "5df4cbe7bac05cba35ac7f5802983eda13325dff",
-   "source": "bbc-tennis",
-   "source_name": "BBC Sport",
-   "sport": "tennis",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/tennis/articles/cm5y18p5v12yo?at_medium=RSS&at_campaign=rss",
-   "title": "Tennis the saviour for player who tried to take own life before Wimbledon",
-   "summary": "Swiss player Leandro Riedi tried to take his own life days before playing at Wimbledon in 2024. Now he wants to tell his story.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-19T06:17:35+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "tennis",
-    "wimbledon"
-   ]
-  },
-  {
-   "id": "6966e279157e0175c10aa0265c982b29768343b8",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/absolutely-shocking-wasim-jaffer-says-india-missed-mohammed-siraj-on-day-1-6826/",
-   "title": "'Absolutely shocking' – Wasim Jaffer says India missed Mohammed Siraj on Day 1",
-   "summary": "Former India batter Wasim Jaffer criticises the omission of Mohammed Siraj from the playing XI in the opening Test against New Zealand at Basin Reserve, Wellington.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-19T06:15:42+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "batter"
-   ]
-  },
-  {
-   "id": "3ec8cacc856395f0a79291b41200a9df97362228",
-   "source": "the-race",
-   "source_name": "The Race",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.the-race.com/formula-1/f1-2027-biometric-data-plan-whoop-max-verstappen-not-a-fan/",
-   "title": "Verstappen isn't a fan of F1's 2027 biometric data plan",
-   "summary": "F1 is going to introduce biometric data into its broadcast package next year - but Max Verstappen doesn't want anything to do with it",
-   "summary_method": "feed",
-   "author": "Edd Straw",
-   "published_at": "2026-11-19T06:13:10+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "verstappen"
-   ]
-  },
-  {
-   "id": "64b1f05debdf11a2aaa999b37a7eba90af17b895",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/henry-thornton-in-line-for-t20i-debut-as-australia-bolster-pace-attack-against-england-8639/",
-   "title": "Henry Thornton in line for T20I debut as Australia bolster pace attack against England",
-   "summary": "Henry Thornton and Riley Meredith have been added to Australia's T20I squad for the five-match series against England, starting at the MCG on November 21.",
-   "summary_method": "feed",
-   "author": "pranav_ranjith",
-   "published_at": "2026-11-19T06:12:32+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": []
-  },
-  {
-   "id": "bbd2e180e104889d7fa95e940a658a1832c2a7bc",
-   "source": "guardian-tennis",
-   "source_name": "The Guardian",
-   "sport": "tennis",
-   "sports_ok": true,
-   "url": "https://www.theguardian.com/sport/2026/nov/19/sonay-kartal-tennis-injury-social-media-abuse",
-   "title": "‘I see comments every day’: Sonay Kartal’s fightback against injury and online abuse",
-   "summary": "British tennis star has bounced back after six months out but wants more to be done about vitriol aimed at players Sonay Kartal believes the vitriolic abuse and threats that she and her fellow players receive after every match have become an unavoidable part of her job. “Unfortunately, it’s something that comes with the sport,” the British No 2 says. “I don’t really have a choice to not deal with it.",
-   "summary_method": "feed",
-   "author": "Tumaini Carayol",
-   "published_at": "2026-11-19T06:00:21+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "tennis"
-   ]
-  },
-  {
-   "id": "2ab3e60aa04bc2c462e99c341653b9f683ab6c3b",
-   "source": "autosport-f1",
-   "source_name": "Autosport",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.autosport.com/f1/news/max-verstappen-if-they-let-me-write-the-rules-f1-wouldnt-be-allowed-in-certain-places/10875462/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Why Verstappen's ideal F1 rules would make some circuits off-limits",
-   "summary": "Although the FIA's announcement was only online for five minutes, there is no doubt in the paddock that V8 engines will return to Formula 1. An agreement in principle has been reached on a 2.1-litre turbocharged V8 with a smaller electrical component, which is set to be introduced in 2030 rather than 2031.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-19T06:00:15+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "formula 1",
-    "verstappen"
-   ]
-  },
-  {
-   "id": "fc59a178b077efc64dedf357947311a61828615e",
-   "source": "racefans",
-   "source_name": "RaceFans",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.racefans.net/2026/11/19/beating-red-bull-to-third-place-matters-says-norris-its-a-hell-of-a-lot-of-money/",
-   "title": "Beating Red Bull to third place matters, says Norris: “It’s a hell of a lot of money” | Formula 1",
-   "summary": "Lando Norris says taking third place in the constructors' championship matters because it means more bonus money for the teams' staff.",
-   "summary_method": "feed",
-   "author": "Keith Collantine",
-   "published_at": "2026-11-19T05:59:40+00:00",
-   "fetched_at": "2026-11-19T21:43:06.046027+00:00",
-   "tags": [
-    "formula 1",
-    "lando norris",
-    "constructors' championship"
-   ]
-  },
-  {
-   "id": "031b905799470ad54e860f07dba360a37e0f2013",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/nz-vs-ind-2026-new-zealand-vs-india-highlights-review-1st-test-day-1-3757/",
-   "title": "NZ vs IND 2026: New Zealand vs India Highlights & Review – 1st Test, Day 1",
-   "summary": "New Zealand finished Day 1 on 243 for 5 in Wellington. Henry Nicholls played a key role in rescuing New Zealand from the early collapse, finishing the first day unbeaten on 113 off 221 balls, hitting 14 boundaries.",
-   "summary_method": "extract",
-   "author": "pranav_ranjith",
-   "published_at": "2026-11-19T05:42:10+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": []
-  },
-  {
-   "id": "d60208e5d72b97963794e303abb1841f50d95948",
-   "source": "guardian-f1",
-   "source_name": "The Guardian",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.theguardian.com/sport/2026/nov/19/lewis-hamilton-denies-distrust-ferrari-las-vegas-f1-gp",
-   "title": "Lewis Hamilton denies lack of trust at ‘super united’ Ferrari before Las Vegas GP",
-   "summary": "Lewis Hamilton has denied there is a lack of trust with his Ferrari team, insisting they are increasingly working well together, despite having overruled pit calls in two of the last four races. The seven‑time world champion ignored the team’s instruction to take a pit stop under the virtual safety car, at the same time as his teammate Charles Leclerc during the Singapore Grand Prix in October.",
-   "summary_method": "feed",
-   "author": "Giles Richards in Las Vegas",
-   "published_at": "2026-11-19T05:36:29+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "grand prix",
-    "hamilton",
-    "leclerc",
-    "pit stop"
-   ]
-  },
-  {
-   "id": "f62f483530d8bd9006879e3b7ee30d5c173dadce",
-   "source": "sportstar-cricket",
-   "source_name": "Sportstar",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://sportstar.thehindu.com/cricket/india-vs-new-zealand-first-test-day-1-live-score-updates-highlights-commentary-runs-wickets/article71717269.ece",
-   "title": "India vs New Zealand, 1st Test Day 1 Highlights: NZ finish on 243/5",
-   "summary": "Follow Sportstar’s highlights of Day 1 of the first Test between India and New Zealand in Wellington.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-19T05:36:14+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": []
-  },
-  {
-   "id": "f23da51d3798c30d2ba8d3704f4d8d61c020272d",
-   "source": "sportstar-cricket",
-   "source_name": "Sportstar",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://sportstar.thehindu.com/cricket/pakistan-vs-sri-lanka-live-score-second-2nd-test-day-3-updates-scorecard-pak-v-sl-highlights-matchcentre/article71718596.ece",
-   "title": "PAK vs SL, 2nd Test Day 3 LIVE score: Sri Lanka looking to take lead against Pakistan; Real-time updates, commentary",
-   "summary": "PAK vs SL, 2nd Test: Catch the real-time updates from Day 3 of the second Test between Pakistan and Sri Lanka in Rawalpindi.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-19T05:29:32+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": []
-  },
-  {
-   "id": "82f098f29c3eb789df874b7cf13c70d3526ebbdd",
-   "source": "guardian-cricket",
-   "source_name": "The Guardian",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.theguardian.com/media/2026/nov/19/shame-old-aussies-to-fresh-chaos-what-the-uk-papers-say-about-bancrofts-explosive-ball-tampering-claims-ntwnfb",
-   "title": "‘Shame old Aussies’ to ‘fresh chaos’: what the UK papers say about Bancroft’s explosive ball tampering claims",
-   "summary": "Sports sections of British newspapers deliver their take on the unfolding Cricket Australia sandpaper saga The sports sections of the UK’s major mastheads are relishing the never-ending crisis engulfing Australian cricketing, after a key player in the ball tampering controversy, Cameron Bancroft, alleged everyone on the team knew about the 2018 plot.",
-   "summary_method": "feed",
-   "author": "Cait Kelly",
-   "published_at": "2026-11-19T04:06:19+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "cricket"
-   ]
-  },
-  {
-   "id": "d4ba8ddf73cb7673d1f5c4250746d1b88f2f1ac3",
-   "source": "autosport-f1",
-   "source_name": "Autosport",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.autosport.com/f1/news/alonso-wont-stay-for-v8-return-f1-has-lost-16-years-of-pure-racing/10875426/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Alonso won't stay for V8 return: \"F1 has lost 16 years of pure racing\"",
-   "summary": "Although the FIA's formal confirmation on Tuesday was only online for a few minutes before being temporarily taken down again, it is clear to everyone in the paddock that V8 engines will return to Formula 1. The agreement in principle involves a 2.1-litre turbocharged V8 – with the turbo being particularly important for Audi and Honda – and a significantly smaller electrical component.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-19T03:53:45+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "formula 1"
-   ]
-  },
-  {
-   "id": "1aaba18720fcdc072642917b2fd8faec1e974524",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/shoaib-akhtar-admits-pakistan-used-bottle-tops-for-ball-tampering-in-england/",
-   "title": "Shoaib Akhtar admits Pakistan used bottle tops for ball tampering in England",
-   "summary": "Former Pakistan fast bowler Shoaib Akhtar has revealed how the team altered the ball during tours of England, while pointing to wider tampering practices across international cricket.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-19T03:36:52+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "cricket",
-    "bowler"
-   ]
-  },
-  {
-   "id": "52ad6610541afdd3ef9cb87f532f7a9a2d2f6b03",
-   "source": "guardian-cricket",
-   "source_name": "The Guardian",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.theguardian.com/commentisfree/2026/nov/19/cameron-bancrofts-excruciating-depiction-of-being-the-sandpaper-scapegoat-means-that-cricket-australias-ordeal-is-far-from-over-ntwnfb",
-   "title": "Cameron Bancroft’s excruciating depiction of being the sandpaper scapegoat means that Cricket Australia’s ordeal is far from over | Gideon Haigh",
-   "summary": "It’s the silence of self-protection and the clamour for a patsy that are the most humiliating details of Bancroft’s screed, and point not just to a poor culture but a malign one, writes Gideon Haigh Australia chose the right day to lose a home series to England.",
-   "summary_method": "feed",
-   "author": "Gideon Haigh",
-   "published_at": "2026-11-19T03:14:09+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "cricket"
-   ]
-  },
-  {
-   "id": "950f464f6f23c85b5b4cef67485c76bbaeac5341",
-   "source": "last-word-tennis",
-   "source_name": "Last Word On Tennis",
-   "sport": "tennis",
-   "sports_ok": true,
-   "url": "https://lastwordonsports.com/tennis/2026/11/18/atp-finals-best-bets-zverev-fils/",
-   "title": "ATP Finals Best Bets Including Alexander Zverev Vs Arthur Fils",
-   "summary": "If Jodar loses one set here or Zverev loses one set to Fils, he’s out. If Fils can at least win one set in this match, the only way he fails to make the semifinals is if Shelton beats Jodar in straight sets.",
-   "summary_method": "extract",
-   "author": "Matt Zemek",
-   "published_at": "2026-11-19T03:00:39+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "zverev"
-   ]
-  },
-  {
-   "id": "8855eda6237f40768e6a724b9ae49dd9a5a8da1b",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/three-years-on-indias-2023-odi-world-cup-final-heartbreak-at-ahmedabad-remembered/",
-   "title": "Three years on: India's 2023 ODI World Cup final heartbreak at Ahmedabad remembered",
-   "summary": "November 19, 2026 marks three years since Australia defeated India by six wickets in the ODI World Cup final at Narendra Modi Stadium, Ahmedabad.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-19T02:37:08+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": []
-  },
-  {
-   "id": "95f22387e6a426fa6865b11fec209799597e6f47",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/jasprit-bumrah-surpasses-javagal-srinath-to-enter-indias-top-10-test-wicket-takers-2884/",
-   "title": "Jasprit Bumrah surpasses Javagal Srinath to enter India's top 10 Test wicket-takers",
-   "summary": "The 32-year-old claimed 3 wickets for 21 runs in 10 overs on day one at Basin Reserve, Wellington, taking his Test tally to 237 wickets.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-19T02:23:10+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "wicket",
-    "bumrah"
-   ]
-  },
-  {
-   "id": "a4a6373e6f14a366b05a124efd55a3da61f89c61",
-   "source": "the-race",
-   "source_name": "The Race",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.the-race.com/formula-1/ollie-bearman-strange-ferrari-f1-contract-situation-2027/",
-   "title": "Why 'disappointed' Bearman still doesn’t have 2027 F1 deal",
-   "summary": "Ollie Bearman is \"disappointed\" he is still without a confirmed 2027 F1 deal as his Ferrari future has become clouded by what he admits is a \"strange\" situation",
-   "summary_method": "feed",
-   "author": "Scott Mitchell-Malm",
-   "published_at": "2026-11-19T02:04:50+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": []
-  },
-  {
-   "id": "2efcad03fad78f1e273b73749835b860e2ce8123",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/icc-responsible-for-ball-tampering-the-guidance-should-be-clear-greg-chappell-as-sandpapergate-fire-reignites-9456/",
-   "title": "'ICC responsible for ball tampering, the guidance should be clear' - Greg Chappell as Sandpapergate fire reignites",
-   "summary": "Former Australian captain Greg Chappell has called on the ICC to take greater responsibility for ball tampering rules and penalties, reigniting debate over the 2018 Sandpapergate scandal.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-19T01:55:34+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": []
-  },
-  {
-   "id": "b18fc3b0f41c6c3c3f2a918615de0e47cc40afc2",
-   "source": "guardian-cricket",
-   "source_name": "The Guardian",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.theguardian.com/sport/2026/nov/19/cameron-bancroft-sandpapergate-ball-tampering-cricket-australia-cummins-warner-lehmann-ntwnfb",
-   "title": "Pat Cummins stands by ‘consistent’ sandpaper position after Cameron Bancroft’s claims",
-   "summary": "Pat Cummins is standing firm on his position around “sandpapergate” after Cameron Bancroft claimed Australia’s Test bowlers in South Africa in 2018 gave him feedback on his “work on the ball”.",
-   "summary_method": "feed",
-   "author": "Luca Ittimani",
-   "published_at": "2026-11-19T01:47:37+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "pat cummins"
-   ]
-  },
-  {
-   "id": "bba32d9c4d89ab0e4aa7056d058cb379318df710",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/flabbergasted-that-india-have-left-out-mohammed-siraj-harsha-bhogle/",
-   "title": "Flabbergasted that India have left out Mohammed Siraj: Harsha Bhogle",
-   "summary": "The cricket commentator expressed disappointment at Mohammed Siraj being benched for India's Test series opener against New Zealand at Basin Reserve in Wellington.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-19T01:42:45+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "cricket"
-   ]
-  },
-  {
-   "id": "3ad0924c9464b11610b20ca0b0d1876d58e8e99d",
-   "source": "sportstar-cricket",
-   "source_name": "Sportstar",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://sportstar.thehindu.com/cricket/ipl/csk-vs-dc-ipl-2026-match-report-news-result-sanju-samson-century-chennai-super-kings/article70852009.ece",
-   "title": "CSK vs DC, IPL 2026: Samson ton fires CSK to first win of season",
-   "summary": "Asked to bat first, CSK posted 212 for two courtesy of Samson’s blazing 115* off 56 balls. In the second innings, Overton nabbed four as DC was bundled out for 189 runs.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-19T01:04:14+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "innings"
-   ]
-  },
-  {
-   "id": "eec873fa28d999805d02bd645712b7c74a7a0603",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/yashasvi-jaiswals-sharp-catch-at-forward-short-leg-helps-jasprit-bumrah-dismiss-daryl-mitchell/",
-   "title": "Yashasvi Jaiswal's sharp catch at forward short-leg helps Jasprit Bumrah dismiss Daryl Mitchell",
-   "summary": "With New Zealand reeling at 52 for 4 in 21 overs, Jasprit Bumrah claimed his second wicket as Yashasvi Jaiswal held a sharp catch at forward short-leg to send Daryl Mitchell back for just 1.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-19T00:45:06+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "wicket",
-    "bumrah"
-   ]
-  },
-  {
-   "id": "b2dbaaf4506eeda073263c021cb6c23a2459a46e",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/temba-bavuma-ruled-out-of-fielding-duties-as-aiden-markram-takes-over-south-africa-captaincy/",
-   "title": "Temba Bavuma ruled out of fielding duties as Aiden Markram takes over South Africa captaincy",
-   "summary": "Temba Bavuma picked up a right calf strain during the first Test against Bangladesh at the Wanderers, ruling him out of the second innings in the field.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-19T00:33:43+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "innings"
-   ]
-  },
-  {
-   "id": "b5be29c46ba693835e886456e5f9f59207f97405",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/lucky-escape-for-rachin-ravindra-as-india-opt-against-drs-on-caught-behind-appeal/",
-   "title": "Lucky escape for Rachin Ravindra as India opt against DRS on caught-behind appeal",
-   "summary": "Replays suggested Rachin Ravindra had edged an Anshul Kamboj delivery, but captain Shubman Gill chose not to take the review despite Rishabh Pant's interest in the appeal.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-19T00:18:10+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": []
-  },
-  {
-   "id": "ba46089bc4f12283503c00c3a6fdfb402731b29a",
-   "source": "bbc-cricket",
-   "source_name": "BBC Sport",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242440?at_medium=RSS&at_campaign=rss",
-   "title": "Ainsworth stars as Scorchers beat Hurricanes - WBBL scorecard",
-   "summary": "Latest scorecard from the Women's Big Bash League match between Hobart Hurricanes and Perth Scorchers at Brisbane's Allan Border Field.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-19T00:00:00+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "big bash"
-   ]
-  },
-  {
-   "id": "66994f205cd743d0655caae90e5ea641793750c6",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/tough-on-senior-players-sunil-gavaskar-fumes-after-gautam-gambhir-led-india-omits-mohammed-siraj-and-ravindra-jadeja/",
-   "title": "'Tough on senior players' - Sunil Gavaskar fumes after Gautam Gambhir-led India omits Mohammed Siraj and Ravindra Jadeja",
-   "summary": "The legendary batter expressed concern over the decision to leave out two experienced players for the opening Test against New Zealand at Basin Reserve, Wellington.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-18T23:54:28+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "batter"
-   ]
-  },
-  {
-   "id": "c92d30a3c70b0f9d022d2b0ea996438442f0ad78",
-   "source": "espncricinfo",
-   "source_name": "ESPNcricinfo",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.cricinfo.com/ci/content/story/1563151.html?ex_cid=OTC-RSS",
-   "title": "'Consistent and adamant' - Cummins stands by sandpaper denials",
-   "summary": "The Australia captain's agent said 'there is nothing he hasn't answered' in the wake of Bancroft's revelations",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-18T23:39:18+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": []
-  },
-  {
-   "id": "fbc987354990f5f1437a2c7f062452bf8fbd6aa0",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/tom-latham-equals-virender-sehwag-in-ducks-tally-as-test-opener-after-wellington-dismissal-4787/",
-   "title": "Tom Latham equals Virender Sehwag in ducks tally as Test opener after Wellington dismissal",
-   "summary": "Tom Latham was dismissed for a duck off Jasprit Bumrah on Day 1 of the first Test at Basin Reserve, Wellington, equalling Virender Sehwag's tally of 15 ducks as a Test opener.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-18T23:29:25+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "bumrah"
-   ]
-  },
-  {
-   "id": "ce0a45793f53918d540930dfd3829e74b013979b",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/position-hasnt-changed-in-eight-years-pat-cummins-consistent-and-adamant-after-bancroft-adds-fuel-to-sandpapergate-row-1172/",
-   "title": "'Position hasn't changed in eight years' - Pat Cummins 'consistent' and 'adamant' after Bancroft adds fuel to Sandpapergate row",
-   "summary": "Cameron Bancroft's 4,500-word article published on November 19, 2026 directly contradicts Pat Cummins's long-held account of the 2018 Cape Town ball-tampering scandal.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-18T23:06:37+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "pat cummins"
-   ]
-  },
-  {
-   "id": "e7beea68f1b313751a48b66be4ccbdfc67f000f8",
-   "source": "tennis-majors",
-   "source_name": "Tennis Majors",
-   "sport": "tennis",
-   "sports_ok": true,
-   "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/the-saddest-match-of-my-career-cobolli-in-tears-after-his-turin-exit-867281.html",
-   "title": "“The saddest match of my career”: Cobolli fights back tears after his Turin exit",
-   "summary": "After a 7-6(6), 6-0 defeat on his ATP Finals debut in Turin, the world No 6 tried to hold back his tears when asked about his season, then spoke of pride, sacrifices, a crowd he felt he let down and a dream he wanted to enjoy.",
-   "summary_method": "feed",
-   "author": "Cédric Rouquette",
-   "published_at": "2026-11-18T22:47:22+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": []
-  },
-  {
-   "id": "82f10025bd96200584899805f256fa84108ef6df",
-   "source": "guardian-cricket",
-   "source_name": "The Guardian",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.theguardian.com/sport/2026/nov/19/cameron-bancroft-statement-sandpapergate-ball-tampering-australia-cricket-ntwnfb",
-   "title": "‘We all knew’: Cameron Bancroft – his full ‘sandpapergate’ statement",
-   "summary": "Eight years of carrying the burden of the country on my shoulders. The public need to know my story today On Wednesday morning, Cricket Australia CEO Todd Greenberg announced that CA will open an independent forum for all those who were on the 2018 South African tour. I appreciate Todd’s comments and the chance for players and staff to have an opportunity to speak.",
-   "summary_method": "feed",
-   "author": "Cameron Bancroft",
-   "published_at": "2026-11-18T22:36:16+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "cricket"
-   ]
-  },
-  {
-   "id": "6465082c3e54e5362aacc76f1c46d7e1195c4079",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/cxnv4q2qnvjvo?at_medium=RSS&at_campaign=rss",
-   "title": "Man Utd pursuing Como's Paz - Thursday's gossip",
-   "summary": "Manchester United pursuing Nico Paz, Besiktas plot move for Amad Diallo, Barcelona to rebuff offers for Alejandro Balde, plus more.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-18T22:34:05+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "manchester united",
-    "barcelona"
-   ]
-  },
-  {
-   "id": "6aaf1d75e18f3752126ead6988d399437b73ce02",
-   "source": "guardian-football",
-   "source_name": "The Guardian",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.theguardian.com/football/2026/nov/18/manchester-united-infamous-1974-relegation-is-a-warning-from-history",
-   "title": "Manchester United’s infamous 1974 relegation is a warning from history",
-   "summary": "It may have been a different era, but the 1970s contain salutary lessons for a club in serious decline once again In many ways, there are striking parallels between the Manchester United relegated in 1974 and the Manchester United sitting in the relegation zone at this stage of the season for the first time in 40 years. A legendary manager leaves, his shadow remains; with boardroom dithering and uncertainty, his replacements churn and burn as the club slide over several years.",
-   "summary_method": "feed",
-   "author": "Sam Cunningham",
-   "published_at": "2026-11-18T22:30:10+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "manchester united"
-   ]
-  },
-  {
-   "id": "deb1866f9048766c692703890fdf3cd2a3b06fd4",
-   "source": "espn-tennis",
-   "source_name": "ESPN",
-   "sport": "tennis",
-   "sports_ok": true,
-   "url": "https://www.espn.com/tennis/story/_/id/50521030/alcaraz-cruises-medvedev-atp-finals-leg-issue",
-   "title": "Alcaraz cruises past Medvedev at ATP Finals despite leg issue",
-   "summary": "Carlos Alcaraz kept up his strong end-of-season form Wednesday, defeating Daniil Medvedev in straight sets at the ATP Finals in Turin, Italy.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-18T22:29:15+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "alcaraz",
-    "medvedev"
-   ]
-  },
-  {
-   "id": "5e4758cb5723e6e6d35bdb7e49ca61242f0fa0d3",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/watch-jasprit-bumrah-castles-tom-latham-in-first-over-of-first-test/",
-   "title": "WATCH: Jasprit Bumrah castles Tom Latham in first over of first Test",
-   "summary": "Jasprit Bumrah struck on the third ball of the first over at Basin Reserve on November 19, sending New Zealand captain Tom Latham's off stump out of the ground for a duck.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-18T22:29:04+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "bumrah"
-   ]
-  },
-  {
-   "id": "4a80ce94017bbacad276a903b86481e01490b20e",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/videos/cjy5xkq5wwrgo?at_medium=RSS&at_campaign=rss",
-   "title": "Buurman rescues late Chelsea win against PSG",
-   "summary": "Veerle Buurman scores an 87th-minute winner for Chelsea as they edge past Paris St-Germain 1-0 in the Women's Champions League to move top of the table.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-18T22:13:49+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "champions league",
-    "chelsea"
-   ]
-  },
-  {
-   "id": "651b75d0b75a8736c22149060bce26091dd86f6a",
-   "source": "guardian-football",
-   "source_name": "The Guardian",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.theguardian.com/football/2026/nov/18/chelsea-paris-saint-germain-womens-champions-league-match-report",
-   "title": "Veerle Buurman scrambles late WCL winner to push blunt Chelsea past PSG",
-   "summary": "Chelsea were made to work hard for three Champions League points against a resilient Paris Saint-Germain side but their patience paid off, Veerle Buurman squeezing the ball in at the near post to put them, temporarily at least, at the top of the table in the league phase.",
-   "summary_method": "feed",
-   "author": "Suzanne Wrack at the Cherry Red Records Stadium",
-   "published_at": "2026-11-18T22:06:45+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "champions league",
-    "chelsea"
-   ]
-  },
-  {
-   "id": "667bd67f3ff139e80c6d3c07549766bf4b88b001",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sounds/play/p0pnqxmx?at_medium=RSS&at_campaign=rss",
-   "title": "Euro Leagues",
-   "summary": "Who makes the list of the Top 10 European Strikers of the Century so far?",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-18T22:06:00+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": []
-  },
-  {
-   "id": "a84c61a4c4e8e0dd609c22d9800a40232b6813c2",
-   "source": "espncricinfo",
-   "source_name": "ESPNcricinfo",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.cricinfo.com/ci/content/story/1563144.html?ex_cid=OTC-RSS",
-   "title": "India leave Siraj and Jadeja out of opening Test in New Zealand",
-   "summary": "",
-   "summary_method": "stub",
-   "author": null,
-   "published_at": "2026-11-18T22:03:27+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": []
-  },
-  {
-   "id": "8301a357f78a985a6cd8b780b9c983e0dd3591db",
-   "source": "skysports-football",
-   "source_name": "Sky Sports",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.skysports.com/football/chelsea-women-vs-paris-saint-germain-women/report/578268",
-   "title": "Chelsea snatch late winner vs PSG to move top of WCL table",
-   "summary": "Veerle Buurman's late winner snatched a late 1-0 win for Chelsea against Paris Saint-Germain to move them to the top of the Champions League table.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-18T22:00:00+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "champions league",
-    "chelsea"
-   ]
-  },
-  {
-   "id": "774fdd53f6d6dfccadc80f77bf2d30a1ca6492f2",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/nz-vs-ind-2026-why-is-mohammed-siraj-not-playing-in-the-1st-test-1052/",
-   "title": "NZ vs IND 2026: Why is Mohammed Siraj not playing in the 1st Test?",
-   "summary": "Siraj played the last ODI in the five-match 50-over series.",
-   "summary_method": "feed",
-   "author": "chirayu_jain",
-   "published_at": "2026-11-18T21:46:41+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": []
-  },
-  {
-   "id": "582575798da468b2ee608de6746bf073733e2ffb",
-   "source": "the-race",
-   "source_name": "The Race",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.the-race.com/formula-1/our-verdict-on-cadillac-keeping-bottas-over-herta-for-f1-2027/",
-   "title": "Our verdict on Cadillac keeping Bottas over Herta for F1 2027",
-   "summary": "Colton Herta has his superlicence, but Cadillac's committed to Valtteri Bottas for 2027.",
-   "summary_method": "feed",
-   "author": "Edd Straw",
-   "published_at": "2026-11-18T21:33:27+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": []
-  },
-  {
-   "id": "bda89c60bd7fa9df3607e8ca30b8ff7d4ed36055",
-   "source": "perfect-tennis",
-   "source_name": "Perfect Tennis",
-   "sport": "tennis",
-   "sports_ok": true,
-   "url": "https://www.perfect-tennis.com/atp-finals-2026-day-4-recap/",
-   "title": "ATP Finals 2026 Day 4 Recap",
-   "summary": "Day 4 of the 2026 ATP Finals saw Carlos Alcaraz secure his place in the semi-finals with another impressive straight-sets victory, while Frances Tiafoe kept his hopes alive by defeating home favourite Flavio Cobolli. Alcaraz made light work of Daniil Medvedev, dominating from the baseline and never facing a break point.",
-   "summary_method": "feed",
-   "author": "Jonathan",
-   "published_at": "2026-11-18T21:30:10+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": [
-    "alcaraz",
-    "medvedev",
-    "break point"
-   ]
-  },
-  {
-   "id": "47d09567fda777560161d065e13f70384a110d17",
-   "source": "guardian-football",
-   "source_name": "The Guardian",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.theguardian.com/football/live/2026/nov/18/chelsea-v-paris-saint-germain-psg-womens-champions-league-live-score-updates",
-   "title": "Chelsea v Paris Saint-Germain: Women’s Champions League – live",
-   "summary": "The earlier kick-offs are now over and Manchester City must be thrilled Bunny Shaw remained at the club as she got on the scoresheet again to double City’s lead, which they held onto. City came away with a 2-0 win over Hacken with Real Madrid overcoming Inter Milan in a 3-1 victory.",
-   "summary_method": "feed",
-   "author": "Sarah Rendell",
-   "published_at": "2026-11-18T21:24:26+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": [
-    "champions league",
-    "manchester city",
-    "chelsea",
-    "real madrid"
-   ]
-  },
-  {
-   "id": "fa6bbde3aef4e2acab8589353e130419c418e845",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/cr930l71z5ejo?at_medium=RSS&at_campaign=rss",
-   "title": "Ukrainian FA to blame for failed drugs test - Mudryk",
-   "summary": "Tottenham's on-loan Chelsea winger Mykhailo Mudryk says he blames the Ukrainian Association of Football for his failed drugs test and subsequent ban.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-18T21:22:18+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": [
-    "football",
-    "chelsea",
-    "tottenham"
-   ]
-  },
-  {
-   "id": "7b369fe2cee06a0f035543355f84041ad13eb745",
-   "source": "tennis-majors",
-   "source_name": "Tennis Majors",
-   "sport": "tennis",
-   "sports_ok": true,
-   "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/tiafoe-crushes-cobolli-in-front-on-italian-crowd-alcaraz-qualified-as-group-winner-at-the-atp-finals-867257.html",
-   "title": "Tiafoe crushes Cobolli in front on Italian crowd, Alcaraz qualified as group winner at the ATP Finals",
-   "summary": "Frances Tiafoe beat Flavio Cobolli 7-6(6), 6-0 on Wednesday night at the ATP Finals in Turin for his first win at the event. The result sends Carlos Alcaraz through as winner of the Ivan Lendl Group, knocks out the home favourite and turns Friday’s Medvedev-Tiafoe match into a de facto quarter-final.",
-   "summary_method": "feed",
-   "author": "Cédric Rouquette",
-   "published_at": "2026-11-18T21:18:53+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": [
-    "alcaraz",
-    "medvedev"
-   ]
-  },
-  {
-   "id": "517f5738f6d95d5c4e5d19a8eb6f1c2ce0c4db24",
-   "source": "bbc-f1",
-   "source_name": "BBC Sport",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cqkgr0elvl5zo?at_medium=RSS&at_campaign=rss",
-   "title": "Bottas' stay at Cadillac confirmed for 2027",
-   "summary": "Valtteri Bottas is retained by Cadillac for the 2027 Formula 1 season.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-18T21:18:32+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": [
-    "formula 1"
-   ]
-  },
-  {
-   "id": "2d843f030c7650a2ca7eb1cf2b73ec92b714b9ee",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/ck5y169v1262o?at_medium=RSS&at_campaign=rss",
-   "title": "England defender Carter joins Bay FC after Gotham exit",
-   "summary": "England defender Jess Carter completes a move to Bay FC after leaving Gotham FC as a free agent.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-18T21:07:26+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": []
-  },
-  {
-   "id": "17878083691fa715ed010f580463a5b49882f294",
-   "source": "guardian-cricket",
-   "source_name": "The Guardian",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.theguardian.com/sport/2026/nov/18/australia-cricket-sandpaper-scandal-comment-bancroft-cummins",
-   "title": "Shame is the only punishment in Australian cricket’s sandpaper scandal | Geoff Lemon",
-   "summary": "The time for formal measures has passed but all involved have betrayed the trust of a country whose Test team is sacred Cry havoc. But Cameron Bancroft did not let anything slip, not after close to a decade of keeping his mouth firmly shut.",
-   "summary_method": "feed",
-   "author": "Geoff Lemon",
-   "published_at": "2026-11-18T21:03:24+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": [
-    "cricket"
-   ]
-  },
-  {
-   "id": "5bdb0087bb14e6e9e2c94d83515fb78cf5b68c83",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6174epxv1p4o?at_medium=RSS&at_campaign=rss",
-   "title": "Strasbourg appoint Swansea boss Matos",
-   "summary": "Strasbourg appoint Swansea City's Vitor Matos as the club's new head coach.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-18T20:57:54+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": []
-  },
-  {
-   "id": "653ec604cecdf935c0c33cb098feef46cfff1d88",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm3eg1w4ypz5o?at_medium=RSS&at_campaign=rss",
-   "title": "FA explored legal challenge to Infantino staying on",
-   "summary": "The Football Association considered challenging Gianni Infantino's eligibility to run for a fourth term as Fifa president, but it felt a case was likely to fail.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-18T20:55:01+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": [
-    "football"
-   ]
-  },
-  {
-   "id": "9ffb562258337acf6c4502b06cb3d4228d800ba8",
-   "source": "bbc-cricket",
-   "source_name": "BBC Sport",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sounds/play/p0pnqg9q?at_medium=RSS&at_campaign=rss",
-   "title": "Test Match Special Podcast",
-   "summary": "Reaction to Cameron Bancroft's statement on 'sandpapergate'.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-18T20:29:00+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": [
-    "test match"
-   ]
-  },
-  {
-   "id": "869095ef1b6e03f7c21631bad84c7cd3ade155d2",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/videos/c32l50p1yk8vo?at_medium=RSS&at_campaign=rss",
-   "title": "Hemp and Shaw star as Manchester City get vital win at Hacken",
-   "summary": "Substitutes Lauren Hemp and Khadija Shaw both get on the scoresheet to help Manchester City secure a crucial 2-0 win against Swedish side Hacken in the Champions League.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-18T20:25:40+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": [
-    "champions league",
-    "manchester city"
-   ]
-  },
-  {
-   "id": "5af7f62ed9f0c0f72f09422c0fe6c04796bedf83",
-   "source": "the-race",
-   "source_name": "The Race",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.the-race.com/formula-1/cadillac-keeps-bottas-in-f1-for-2027-despite-herta-rumours/",
-   "title": "Cadillac keeps Bottas in F1 for 2027 despite Herta rumours",
-   "summary": "Despite all its efforts to prepare Colton Herta - and the rumours surrounding his possible graduation to F1 - Cadillac has stuck with Valtteri Bottas for the 2027 season after all",
-   "summary_method": "feed",
-   "author": "Jack Benyon",
-   "published_at": "2026-11-18T20:10:50+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": []
-  },
-  {
-   "id": "e01459b9f188f3b08437de0dba89b706cdf3bdd7",
-   "source": "racefans",
-   "source_name": "RaceFans",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.racefans.net/2026/11/18/official-bottas-to-stay-at-cadillacin-2027/",
-   "title": "Official: Bottas to stay at Cadillac in 2027 alongside Perez | Formula 1",
-   "summary": "Colton Herta will not make hie Formula 1 debut next year as Cadillac has confirmed Valtteri Bottas will continue to drive for them.",
-   "summary_method": "feed",
-   "author": "Keith Collantine",
-   "published_at": "2026-11-18T20:07:11+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": [
-    "formula 1"
-   ]
-  },
-  {
-   "id": "c598b7560a0e76c682eea1f19d4f09338e332b24",
-   "source": "autosport-f1",
-   "source_name": "Autosport",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.autosport.com/f1/news/cadillac-retaining-bottas-for-f1-2027-is-the-logical-move/10875337/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Cadillac retaining Bottas for F1 2027 is the logical move",
-   "summary": "The longest-running contract saga of the Formula 1 season is now at an end. Not that it has been blockbuster material, since it revolves around a team struggling to lift itself from the back of the grid.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-18T20:01:35+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": [
-    "formula 1"
-   ]
-  },
-  {
-   "id": "ce9f10ce0cc79c42739cda4b2bcaa2423c4f58ce",
-   "source": "autosport-f1",
-   "source_name": "Autosport",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.autosport.com/f1/news/cadillac-completes-f1-2027-driver-pairing/10875162/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "Cadillac completes F1 2027 driver pairing",
-   "summary": "Incumbent Valtteri Bottas will remain with the Cadillac Formula 1 team through 2027 after the US-owned team decided against fast-tracking American test driver Colton Herta to a race seat. Bottas will stay on board with Cadillac alongside Sergio Perez as initially planned, with both race-winning veterans having signed a multi-year deal when they initially joined F1's 11th team.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-18T20:01:11+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": [
-    "formula 1"
-   ]
-  },
-  {
-   "id": "91477770eecd7ce68453f16ee33cc1b928b254e3",
-   "source": "guardian-football",
-   "source_name": "The Guardian",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.theguardian.com/football/2026/nov/18/mauricio-pochettino-arrives-manchester-united-head-coach-premier-league",
-   "title": "‘An honour’: Pochettino up for challenge of leading Manchester United revival",
-   "summary": "Mauricio Pochettino said it was “an honour” and “a privilege” to be the new Manchester United head coach after arriving in England on Wednesday. Pochettino flew from Cincinnati to Manchester overnight after overseeing the USA beating Haiti in his final game in charge. Members of Pochettino’s staff landed earlier in the week to begin work at Carrington, laying the foundations as United seek to turn their season around.",
-   "summary_method": "feed",
-   "author": "Will Unwin",
-   "published_at": "2026-11-18T19:58:26+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": [
-    "manchester united"
-   ]
-  },
-  {
-   "id": "e2e05c85dd8e59074a4f93d6b01e7277d1fc7c8f",
-   "source": "espncricinfo",
-   "source_name": "ESPNcricinfo",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.cricinfo.com/ci/content/story/1563115.html?ex_cid=OTC-RSS",
-   "title": "The key takeaways from Cameron Bancroft's revelations about sandpapergate",
-   "summary": "Who knew what? Who objected? And had Australia done it before they were caught?",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-18T19:56:38+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": []
-  },
-  {
-   "id": "932ceac082516021ada9a46de038df99d7880dbe",
-   "source": "skysports-football",
-   "source_name": "Sky Sports",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.skysports.com/football/bk-hcken-women-vs-manchester-city-women/report/578269",
-   "title": "Hemp stars as Man City beat Hacken in Champions League",
-   "summary": "Lauren Hemp scored one and assisted another as Manchester City beat BK Hacken 2-0 in their penultimate Women's Champions League league phase game on Wednesday.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-18T19:50:00+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": [
-    "champions league",
-    "manchester city"
-   ]
-  },
-  {
-   "id": "1661a0b058f7472eb63e54ad4338f6b04ec3a1b3",
-   "source": "tennis-majors",
-   "source_name": "Tennis Majors",
-   "sport": "tennis",
-   "sports_ok": true,
-   "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/wow-that-was-a-good-one-alcaraz-admits-he-sometimes-surprises-himself-867253.html",
-   "title": "“Wow, that was a good one”: Alcaraz admits he sometimes surprises himself",
-   "summary": "At the ATP Finals in Turin, the Spaniard smiled as he admitted that some of his most spectacular winners are as much a surprise to him as to his opponents, before explaining how his injury-hit season changed the way he sees the game.",
-   "summary_method": "feed",
-   "author": "Cédric Rouquette",
-   "published_at": "2026-11-18T19:25:00+00:00",
-   "fetched_at": "2026-11-19T09:12:10.039476+00:00",
-   "tags": [
-    "alcaraz"
-   ]
-  },
-  {
-   "id": "11a03d61f5a51a136e9162d7b5896d90d70968ca",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/news/articles/cq4gnx28zp5lo?at_medium=RSS&at_campaign=rss",
-   "title": "Leicester split with sponsor after porn actress row",
-   "summary": "A fans group had complained after BC Game appointed a porn actress as a brand ambassador.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-18T19:10:21+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": []
-  },
-  {
-   "id": "5845d995ec74b5dbf0c459cc996d29994e71b8dc",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/c61k9mz9vvkyo?at_medium=RSS&at_campaign=rss",
-   "title": "From kit boy to manager at 28 - Dumbarton appoint Fellowes",
-   "summary": "Martin Fellowes becomes the youngest manager in SPFL history, taking on the Dumbarton job at the age of 28.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-18T19:09:00+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": []
-  },
-  {
-   "id": "abe1e43f747203dc6a33d2eb04095644bd29ca37",
-   "source": "guardian-football",
-   "source_name": "The Guardian",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.theguardian.com/football/2026/nov/18/leicester-city-bc-game-porn-star-eva-elfie-sponsorship",
-   "title": "Leicester part ways with BC Game after sponsor’s partnership with porn actor",
-   "summary": "Leicester City have ditched their front-of-shirt sponsor, BC Game, after the cryptocurrency casino’s partnership with a porn actor sparked a fan backlash. BC Game, an offshore company registered in Belize that is unlicensed to operate in the UK, had been Leicester’s main sponsor since 2024. This month BC Game named Eva Elfie a brand ambassador, leading the Foxes Trust, Leicester’s supporters’ trust, to highlight the “devastating impacts” caused by gambling and pornography.",
-   "summary_method": "feed",
-   "author": "Ben Fisher",
-   "published_at": "2026-11-18T19:01:59+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": []
-  },
-  {
-   "id": "e5c9f0f0e9f7c56330c39783f737db8c28ced63f",
-   "source": "guardian-football",
-   "source_name": "The Guardian",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.theguardian.com/football/2026/nov/18/emma-hayes-usmnt-head-coach-hiring-process",
-   "title": "Emma Hayes to assist in US Soccer hiring process for next USMNT coach",
-   "summary": "The US women’s national team head coach, Emma Hayes, said she was “confident in the group that is being put together” to select her next counterpart for the men’s team – a group that includes her. Speaking after announcing her team’s squad for the ­Concacaf championship and World Cup qualifier, Hayes shed light for the first time on her role in searching for Mauricio Pochettino’s replacement after the Argentinian decamped to Manchester United.",
-   "summary_method": "feed",
-   "author": "Pablo Iglesias Maurer",
-   "published_at": "2026-11-18T18:44:26+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": [
-    "soccer",
-    "manchester united"
-   ]
-  },
-  {
-   "id": "48b3a856b3fa5765ce198845dfcebd7ddc7d1998",
-   "source": "espncricinfo",
-   "source_name": "ESPNcricinfo",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.cricinfo.com/ci/content/story/1563137.html?ex_cid=OTC-RSS",
-   "title": "Paterson on Rabada: 'When you poke the bear, a different KG comes up'",
-   "summary": "Following a wicketless spell, Paterson found himself answering an unexpected question from his five-year-old son about why he can't bowl like Rabada",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-18T18:42:22+00:00",
-   "fetched_at": "2026-11-18T21:30:36.575445+00:00",
-   "tags": []
   }
  ]
 }
