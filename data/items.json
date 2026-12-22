@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T21:48:08.305337+00:00",
- "count": 4496,
+ "generated_at": "2026-12-22T07:48:50.521504+00:00",
+ "count": 4456,
  "items": [
   {
    "id": "c7911a7a983e36c0281bbb25550d496df7511427",
@@ -16,6 +16,512 @@
    "published_at": "2026-12-25T15:36:04+00:00",
    "fetched_at": "2026-12-09T13:20:17.211309+00:00",
    "tags": []
+  },
+  {
+   "id": "1e27c44a3f7bd2625d99aac2ce0297124048c1d9",
+   "source": "tennis-majors",
+   "source_name": "Tennis Majors",
+   "sport": "tennis",
+   "sports_ok": true,
+   "url": "https://www.tennismajors.com/atp/novak-djokovic-and-viktor-troicki-part-ways-after-the-paris-masters-report-868453.html",
+   "title": "Novak Djokovic and Viktor Troicki part ways after the Paris Masters (report)",
+   "summary": "The collaboration began in May, just before Roland-Garros. Djokovic will start 2027 without Troicki in his box, after the Paris Masters and a review of the season. He plays the Six Kings Slam exhibition in Riyadh, then opens his year in Adelaide.",
+   "summary_method": "feed",
+   "author": "Cédric Rouquette",
+   "published_at": "2026-12-22T07:43:35+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": [
+    "novak djokovic"
+   ]
+  },
+  {
+   "id": "20af302dc98c0a7de014cd3f20f88ac0da4e1fbe",
+   "source": "bbc-football",
+   "source_name": "BBC Sport",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&at_campaign=rss",
+   "title": "The teenager capped by three countries and tipped to replace Kane",
+   "summary": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-22T07:31:03+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": [
+    "striker"
+   ]
+  },
+  {
+   "id": "d51a32ddaa8d4d449923da61be0547ca0173d71a",
+   "source": "bbc-football",
+   "source_name": "BBC Sport",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sport/football/articles/c623jjkedkvpo?at_medium=RSS&at_campaign=rss",
+   "title": "Who am I? Plus today's other quizzes",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-22T07:18:25+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": []
+  },
+  {
+   "id": "68ab6042c5d113e46f66735e1a710618aafd9840",
+   "source": "racefans",
+   "source_name": "RaceFans",
+   "sport": "f1",
+   "sports_ok": true,
+   "url": "https://www.racefans.net/2026/12/22/low-ratings-keep-all-2026-f1-races-out-of-racefans-readers-top-100/",
+   "title": "Low ratings keep all 2026 F1 races out of RaceFans readers’ Top 100 | Formula 1",
+   "summary": "RaceFans readers rated every grand prix during 2026 but none of them received high enough scores to rank among the top 100 races.",
+   "summary_method": "feed",
+   "author": "Keith Collantine",
+   "published_at": "2026-12-22T07:15:42+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": [
+    "formula 1",
+    "grand prix"
+   ]
+  },
+  {
+   "id": "2e8f01fe9529ef84d6134428dc36f03979c72fc7",
+   "source": "bbc-cricket",
+   "source_name": "BBC Sport",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
+   "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
+   "summary": "With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-22T07:15:36+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": [
+    "joe root"
+   ]
+  },
+  {
+   "id": "d46231f961b0ab82d7fdd7c086546364dc0ef2f0",
+   "source": "crictracker",
+   "source_name": "CricTracker",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.crictracker.com/cricket-match-predictions/new-zealand-women-vs-bangladesh-women-match-prediction-3rd-odi-who-will-win-todays-match-between-nz-w-vs-ban-w-7861/",
+   "title": "New Zealand Women vs Bangladesh Women Match Prediction, 3rd ODI – Who will win today’s match between NZ W vs BAN W?",
+   "summary": "The White Ferns hold an unassailable 2-0 lead in the series.",
+   "summary_method": "feed",
+   "author": "crictrackerstaff",
+   "published_at": "2026-12-22T06:56:59+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": []
+  },
+  {
+   "id": "74243a2667aa71098f15eaedfe1b1933125444cb",
+   "source": "espncricinfo",
+   "source_name": "ESPNcricinfo",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.cricinfo.com/ci/content/story/1567979.html?ex_cid=OTC-RSS",
+   "title": "'Trying to replicate 2024' - MCG curator hopes for five-day thriller after two-day disaster",
+   "summary": "MCG curator Matt Page is hoping to put last year's two-day Test pitch behind him and produce something like the five-day thriller in 2024",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-22T06:47:01+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": []
+  },
+  {
+   "id": "3846a2027dd6fa4706288afd0451fe45b00afafb",
+   "source": "espncricinfo",
+   "source_name": "ESPNcricinfo",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.cricinfo.com/ci/content/story/1567956.html?ex_cid=OTC-RSS",
+   "title": "Murphy called up for Boxing Day, Cummins confident of fitness",
+   "summary": "Murphy a chance to play his first Test in Australia while Lyon is overlooked again, with Konstas joining as cover for Renshaw and Carey",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-22T06:46:31+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": []
+  },
+  {
+   "id": "b90f7bbbaa56bdb58547d15f827f1f021dc19839",
+   "source": "espncricinfo",
+   "source_name": "ESPNcricinfo",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.cricinfo.com/ci/content/story/1567978.html?ex_cid=OTC-RSS",
+   "title": "Kishan in line to lead India in ODI series against Zimbabwe",
+   "summary": "Many regular players are set to attend a BCCI camp in Bengaluru, which will take place at the same time as the ODI series, ahead of the Border-Gavaskar Trophy series",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-22T06:25:56+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": []
+  },
+  {
+   "id": "9bb725f497f7b101d9f29b58db796f86a88b2af7",
+   "source": "sportstar-cricket",
+   "source_name": "Sportstar",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/lalit-modi-r-ashwin-youtube-podcast-associate-nations-spot-ipl-2028/article71844029.ece",
+   "title": "‘At least one Associate nation player in every IPL squad’: Lalit Modi proposes auction reform",
+   "summary": "As per current rules, IPL teams are allowed to have a maximum of eight overseas players in their squads. Only a handful of players from Associate countries have attracted interest at past auctions.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-22T06:23:24+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": []
+  },
+  {
+   "id": "fcbaaf7e9a8cda54b40ae28710078149b99bf5a9",
+   "source": "crictracker",
+   "source_name": "CricTracker",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.crictracker.com/cricket-news/tilak-varma-outlines-test-cricket-ambitions-after-multi-format-success-with-india-3239/",
+   "title": "Tilak Varma outlines Test cricket ambitions after multi-format success with India",
+   "summary": "India's T20I vice-captain has spoken candidly about his desire to break into the Test side, while reflecting on three years of relentless multi-format cricket.",
+   "summary_method": "feed",
+   "author": "pranav_ranjith",
+   "published_at": "2026-12-22T06:18:04+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": [
+    "cricket"
+   ]
+  },
+  {
+   "id": "8a030571ac8b0bb2f4f622b71b5d4b5201ac0cb0",
+   "source": "crictracker",
+   "source_name": "CricTracker",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.crictracker.com/social-tracker-cricket/needs-serious-media-training-social-media-reacts-to-shreyas-iyers-controversial-press-conference-amid-odi-benching-0450/",
+   "title": "'Needs serious media training' - Social media reacts to Shreyas Iyer's controversial press conference amid ODI benching",
+   "summary": "Iyer's sharp response to a reporter's question about his ODI absence drew divided reactions online, with a sports presenter calling for better media training across Indian cricket.",
+   "summary_method": "feed",
+   "author": "crictrackerstaff",
+   "published_at": "2026-12-22T06:01:39+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": [
+    "cricket"
+   ]
+  },
+  {
+   "id": "01d33963d2eee6f7d48e599b48fe375f86ee8581",
+   "source": "crictracker",
+   "source_name": "CricTracker",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.crictracker.com/cricket-news/i-want-to-win-every-icc-trophy-tilak-varma-outlines-future-career-goals-with-india-8179/",
+   "title": "'I want to win every ICC trophy' - Tilak Varma outlines future career goals with India",
+   "summary": "India's T20I vice-captain Tilak Varma has spoken candidly about his ambitions, his match-winning knocks against Pakistan, and the challenges of batting across multiple positions.",
+   "summary_method": "feed",
+   "author": "pranav_ranjith",
+   "published_at": "2026-12-22T05:37:49+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": []
+  },
+  {
+   "id": "6548aac76e974a8a62d7469837a54af881fe9b14",
+   "source": "espncricinfo",
+   "source_name": "ESPNcricinfo",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.cricinfo.com/ci/content/story/1567932.html?ex_cid=OTC-RSS",
+   "title": "Coach Andrew McDonald defends Australia's fitness after 'perfect storm' of injuries",
+   "summary": "Head coach Andrew McDonald said he'd never experienced events like the fourth day in Adelaide",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-22T04:04:48+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": []
+  },
+  {
+   "id": "06a6b08e85849c3d8a88678e0d6a2409ec580f54",
+   "source": "sportstar-cricket",
+   "source_name": "Sportstar",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://sportstar.thehindu.com/cricket/womens-cricket/south-africa-women-vs-india-women-3rd-odi-2026-live-streaming-info-sa-w-v-ind-w-tv-channel-where-to-watch/article71843696.ece",
+   "title": "South Africa vs India, 3rd Women’s ODI 2026 LIVE Streaming info — When, where to watch SA-W v IND-W?",
+   "summary": "Read the live streaming and telecast details of the third and final ODI between South Africa Women and India Women, scheduled on December 22, 2026.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-22T02:43:06+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": []
+  },
+  {
+   "id": "f125e87b3affa5ca8def9300d2ff5d94f12c6feb",
+   "source": "sportstar-cricket",
+   "source_name": "Sportstar",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://sportstar.thehindu.com/cricket/aus-vs-nz-boxing-day-test-todd-murphy-in-for-australia-santner-in-for-new-zealand-melbourne-squads/article71843677.ece",
+   "title": "AUS vs NZ, Boxing Day Test — Murphy called up by Australia; Santner available for New Zealand",
+   "summary": "Todd Murphy has been called up to replace Matt Kuhnemann, who suffered a hamstring injury ‌while fielding as a substitute during the second Test in Adelaide.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-22T02:21:23+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": []
+  },
+  {
+   "id": "a70daabd326db3e2bc20ad8efbde57bcd95991f8",
+   "source": "last-word-tennis",
+   "source_name": "Last Word On Tennis",
+   "sport": "tennis",
+   "sports_ok": true,
+   "url": "https://lastwordonsports.com/tennis/2026/12/21/djokovic-major-changes-2027/",
+   "title": "Novak Djokovic Makes Major Changes Ahead of 2027 Season as Adelaide Return Confirmed",
+   "summary": "In preparation for beginning yet another season on the ATP Tour, it has been a fascinating off-season so far for 24-time Major champion Novak Djokovic. The first major development in Djokovic’s off-season came last week, when it was revealed that, for the first time in two decades, the Serbian had decided to tinker with his racket specifications and reduce its swingweight.",
+   "summary_method": "extract",
+   "author": "Zain Mustafa",
+   "published_at": "2026-12-22T00:15:06+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": [
+    "novak djokovic"
+   ]
+  },
+  {
+   "id": "aa0aeb1fda25600a7d0a6414745e1bdc654052e5",
+   "source": "last-word-tennis",
+   "source_name": "Last Word On Tennis",
+   "sport": "tennis",
+   "sports_ok": true,
+   "url": "https://lastwordonsports.com/tennis/2026/12/21/rublevs-2026-season-recap/",
+   "title": "Andrey Rublev’s 2026 Season Recap: His Worst Since 2018",
+   "summary": "Rublev captured just one title—an ATP 250 in Bastad that ended a nearly 17-month drought—and reached two other finals. Rublev then reached the second week of the French Open, losing a tight five-setter to Jakub Mensik in the fourth round.",
+   "summary_method": "extract",
+   "author": "Ateet Shrivastava",
+   "published_at": "2026-12-22T00:09:58+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": []
+  },
+  {
+   "id": "508e839e0e67e53f78b06bbe7e8c202f81ea4175",
+   "source": "last-word-tennis",
+   "source_name": "Last Word On Tennis",
+   "sport": "tennis",
+   "sports_ok": true,
+   "url": "https://lastwordonsports.com/tennis/2026/12/21/nuno-borgess-2026-review/",
+   "title": "Nuno Borges’s 2026 Season Review: A Personal Record for Match Wins, But No Defining Moments",
+   "summary": "He followed it up with a second-round loss in Auckland and a run to the third round at the Australian Open, eliminating the world #8 Felix Auger-Aliassime (who retired mid-match) in the first round before losing comprehensively to an inspired Learner Tien.",
+   "summary_method": "extract",
+   "author": "Manuel Traquete",
+   "published_at": "2026-12-22T00:07:34+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": []
+  },
+  {
+   "id": "b5a7d6407a5cd3872a48ecd440166a2196bc1d98",
+   "source": "bbc-football",
+   "source_name": "BBC Sport",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss",
+   "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+   "summary": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-22T00:07:19+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": [
+    "chelsea"
+   ]
+  },
+  {
+   "id": "5dc5b1be79c93510071789722d3190565854af66",
+   "source": "bbc-football",
+   "source_name": "BBC Sport",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
+   "title": "One rushed and one overturned - Aston Villa's red-card chaos",
+   "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-22T00:06:14+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": [
+    "chelsea"
+   ]
+  },
+  {
+   "id": "a7398b51ab849f80f852a879613d67150fe23366",
+   "source": "bbc-football",
+   "source_name": "BBC Sport",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss",
+   "title": "Who has made Troy's Premier League team of the week?",
+   "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-21T23:59:48+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": [
+    "premier league"
+   ]
+  },
+  {
+   "id": "5ecb2c7d4cb5ada4d215bb147d9ce80d7a0d47a7",
+   "source": "espncricinfo",
+   "source_name": "ESPNcricinfo",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.cricinfo.com/ci/content/story/1567955.html?ex_cid=OTC-RSS",
+   "title": "Santner joins New Zealand squad for Melbourne, Patel heads to Super Smash",
+   "summary": "Santner has not played since fracturing his right hand while batting in the final ODI against India on November 15",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-21T23:53:12+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": []
+  },
+  {
+   "id": "5697e0bcd3d4b3a5014c9dfcae01576eb65d1ba3",
+   "source": "bbc-football",
+   "source_name": "BBC Sport",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
+   "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
+   "summary": "Premier League: Chelsea 0-2 Aston Villa - Unai Emery interview",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-21T23:30:04+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": [
+    "premier league",
+    "chelsea"
+   ]
+  },
+  {
+   "id": "c9dc27759c0736e4ec405b30122109b0a6dd40bd",
+   "source": "bbc-football",
+   "source_name": "BBC Sport",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&at_campaign=rss",
+   "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
+   "summary": "Chelsea manager Xabi Alonso believes his side \"could have done better\" in their 2-0 loss to Aston Villa, after second-half goals from Danny Welbeck and Joao Pedro were both ruled out for offside against Unai Emery's ten-man team.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-21T23:11:28+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": [
+    "chelsea"
+   ]
+  },
+  {
+   "id": "e46c4b00c8d2d8517a65c7a3bdadbb6e75f24263",
+   "source": "bbc-football",
+   "source_name": "BBC Sport",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
+   "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+   "summary": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-21T22:52:40+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": [
+    "premier league",
+    "chelsea"
+   ]
+  },
+  {
+   "id": "4349c9ad430348a46c9744e7e762a911f6bb98c5",
+   "source": "skysports-football",
+   "source_name": "Sky Sports",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.skysports.com/football/news/11095/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat",
+   "title": "'Erratic, immature and inconsistent' - Chelsea's issues laid bare after Villa loss",
+   "summary": "Gary Neville says Chelsea's inconsistency and defensive frailties once again proved to be their undoing in their 2-0 home defeat to Aston Villa.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-21T22:31:00+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": [
+    "chelsea"
+   ]
+  },
+  {
+   "id": "407f561faca177f490f76bdb55b703e926e3e90d",
+   "source": "skysports-football",
+   "source_name": "Sky Sports",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.skysports.com/football/news/11095/13626639/man-utd-set-to-revive-interest-in-fulham-defender-antonee-robinson-in-january-transfer-window-paper-talk",
+   "title": "Papers: Man Utd set to revive interest in Premier League defender",
+   "summary": "The top stories and transfer rumours from Tuesday's newspapers",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-21T22:30:00+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": [
+    "premier league"
+   ]
+  },
+  {
+   "id": "f1d01b1c0bc2a5815cfd6e4b9e8be4cffedbc626",
+   "source": "skysports-football",
+   "source_name": "Sky Sports",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.skysports.com/watch/video/13626646/chelsea-0-2-aston-villa-premier-league-highlights",
+   "title": "Alysson scores twice as 10-man Villa beat Chelsea in chaotic contest",
+   "summary": "Highlights from the Premier League match between Chelsea and Aston Villa.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-21T22:20:00+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": [
+    "premier league",
+    "chelsea"
+   ]
+  },
+  {
+   "id": "2864047fd2485690746932ad5f9f82a08681ba9c",
+   "source": "skysports-football",
+   "source_name": "Sky Sports",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598",
+   "title": "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red",
+   "summary": "Alysson scored twice before having his red card controversially overturned as 10-man Aston Villa won 2-0 at Chelsea after Joao Gomes was contentiously sent off.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-21T22:00:00+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": [
+    "chelsea"
+   ]
+  },
+  {
+   "id": "cc3b1042f27fe67a6392071fa6ed3df61a3c78aa",
+   "source": "bbc-football",
+   "source_name": "BBC Sport",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sounds/play/p0pvhhhd?at_medium=RSS&at_campaign=rss",
+   "title": "Football Daily",
+   "summary": "Are United improving or were Arsenal just bad? And does bottom at Christmas matter?",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-21T21:12:00+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": [
+    "football",
+    "arsenal"
+   ]
   },
   {
    "id": "2e9b39c26a7057c7f55c38ce6878459dff7a7c09",
@@ -775,6 +1281,23 @@
    "tags": []
   },
   {
+   "id": "b9bc0d16f51ae16926dc6464644c34131fc57dbb",
+   "source": "racefans",
+   "source_name": "RaceFans",
+   "sport": "f1",
+   "sports_ok": true,
+   "url": "https://www.racefans.net/2026/12/21/cowell-leaves-aston-martin-honda-after-two-years/",
+   "title": "Former Mercedes engine chief Cowell leaves Aston Martin after two years | Formula 1",
+   "summary": "Aston Martin has confirmed former Mercedes engine chief Andy Cowell will leave the team at the end of the year.",
+   "summary_method": "feed",
+   "author": "Keith Collantine",
+   "published_at": "2026-12-21T13:21:55+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": [
+    "formula 1"
+   ]
+  },
+  {
    "id": "c457666a5366498c37bf1cc0ac08ee54860252da",
    "source": "sportstar-cricket",
    "source_name": "Sportstar",
@@ -1109,6 +1632,21 @@
    "tags": []
   },
   {
+   "id": "05c8a13b35ff9bc0ca2fedd630eb10fd2f3d0bc3",
+   "source": "crictracker",
+   "source_name": "CricTracker",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.crictracker.com/cricket-match-predictions/south-africa-women-vs-india-women-prediction-3rd-odi-who-will-win-todays-match-between-sa-w-vs-ind-w-0557/",
+   "title": "South Africa Women vs India Women Prediction, 3rd ODI – Who will win today’s match between SA W vs IND W?",
+   "summary": "The Proteas would look to end the series with a consolation win.",
+   "summary_method": "feed",
+   "author": "crictrackerstaff",
+   "published_at": "2026-12-21T12:00:00+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": []
+  },
+  {
    "id": "e880047e4ec2a70e484a760d0f0cfa4e01f1adaa",
    "source": "crictracker",
    "source_name": "CricTracker",
@@ -1139,6 +1677,21 @@
    "tags": [
     "cricket"
    ]
+  },
+  {
+   "id": "e8b1a98e5f273a9d9e25273cd2a25473b0847cab",
+   "source": "racefans",
+   "source_name": "RaceFans",
+   "sport": "f1",
+   "sports_ok": true,
+   "url": "https://www.racefans.net/2026/12/21/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/",
+   "title": "Sainz asserts himself over Albon in otherwise disappointing second year at Williams | 2026 F1 team mates head-to-head",
+   "summary": "Carlos Sainz Jnr made it clear who is the team leader in his second year at Williams but the team badly lost its way in 2026.",
+   "summary_method": "feed",
+   "author": "Keith Collantine",
+   "published_at": "2026-12-21T11:45:52+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": []
   },
   {
    "id": "22291fd6b69c1f5055aa23dafb79e43bd028bb69",
@@ -1567,6 +2120,21 @@
    "author": null,
    "published_at": "2026-12-21T07:18:55+00:00",
    "fetched_at": "2026-12-21T07:41:02.493889+00:00",
+   "tags": []
+  },
+  {
+   "id": "314ab55a52ecefc3e62c34e9293b2a70660f9918",
+   "source": "racefans",
+   "source_name": "RaceFans",
+   "sport": "f1",
+   "sports_ok": true,
+   "url": "https://www.racefans.net/2026/12/21/was-ocon-hard-done-by-again-when-haas-moved-early-to-drop-him-for-2027/",
+   "title": "Was Ocon hard done by again when Haas moved early to drop him for 2027? | 2026 F1 team mates head-to-head",
+   "summary": "Esteban Ocon got a rough deal when he lost his F1 seat eight years ago, but made a comeback. This time around looks rather different.",
+   "summary_method": "feed",
+   "author": "Keith Collantine",
+   "published_at": "2026-12-21T07:16:33+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
    "tags": []
   },
   {
@@ -3809,6 +4377,23 @@
    "published_at": "2026-12-20T08:16:04+00:00",
    "fetched_at": "2026-12-20T17:53:07.966586+00:00",
    "tags": []
+  },
+  {
+   "id": "3a172494989f0abc28d7ed2dd1fe26654199ccbe",
+   "source": "racefans",
+   "source_name": "RaceFans",
+   "sport": "f1",
+   "sports_ok": true,
+   "url": "https://www.racefans.net/2026/12/20/which-team-produced-the-best-and-worst-special-livery-design-of-2026/",
+   "title": "Which team produced the best (and worst) special livery design of 2026? | Debates and Polls",
+   "summary": "Dozens of different liveries appeared on almost every Formula 1 car during the 2026 season. Which did you enjoy the most - and least? Join in this week's poll.",
+   "summary_method": "feed",
+   "author": "Keith Collantine",
+   "published_at": "2026-12-20T08:15:31+00:00",
+   "fetched_at": "2026-12-22T07:48:02.856441+00:00",
+   "tags": [
+    "formula 1"
+   ]
   },
   {
    "id": "6dfe82836dcdee279848ec38d2e261bbe8fa8ad3",
@@ -71972,1297 +72557,6 @@
    "fetched_at": "2026-11-22T08:33:37.637210+00:00",
    "tags": [
     "bowler"
-   ]
-  },
-  {
-   "id": "e97d7c6c038c4fb8b40b693980a2828ace4a8658",
-   "source": "racefans",
-   "source_name": "RaceFans",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.racefans.net/2026/11/22/perez-handed-five-place-grid-penalty-for-qatar-grand-prix-for-camara-collision/",
-   "title": "Perez handed five-place grid penalty for Qatar Grand Prix for Camara collision | Formula 1",
-   "summary": "Perez handed five-place grid penalty for Camara collision",
-   "summary_method": "feed",
-   "author": "Keith Collantine",
-   "published_at": "2026-11-22T07:37:13+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "formula 1",
-    "grand prix"
-   ]
-  },
-  {
-   "id": "c7f08f2c6b7b00b2fa186fbdb3e936b34620de51",
-   "source": "the-race",
-   "source_name": "The Race",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.the-race.com/formula-1/max-verstappen-brutal-response-george-russell-f1-criticism/",
-   "title": "Verstappen delivers brutal response to Russell criticism",
-   "summary": "Max Verstappen says George Russell's criticism has not bothered him because the Mercedes F1 driver is \"so far below my level\"",
-   "summary_method": "feed",
-   "author": "Josh Suttill",
-   "published_at": "2026-11-22T07:35:27+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "verstappen",
-    "george russell"
-   ]
-  },
-  {
-   "id": "26fcb6644fe5f750f1f892e33b9bc3781572350b",
-   "source": "autosport-f1",
-   "source_name": "Autosport",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.autosport.com/f1/news/my-mistake-was-to-lift-why-antonelli-lost-power-in-las-vegas-gp-victory-battle/10876786/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "“My mistake was to lift” – Why Antonelli lost power in Las Vegas GP victory battle",
-   "summary": "Kimi Antonelli has explained the quirky “mistake” that cost him a shot at Formula 1 victory in the Las Vegas Grand Prix. The fastest driver in qualifying, Antonelli was sixth on the grid owing to a five-place drop for an engine change and was the only top-10 starter on mediums rather than softs, which contributed to a further two-position drop on lap one.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T07:27:37+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "formula 1",
-    "grand prix",
-    "qualifying"
-   ]
-  },
-  {
-   "id": "af90ee6bbe6a3c6d4222031fbb16a1b1d8796e0f",
-   "source": "sportstar-cricket",
-   "source_name": "Sportstar",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://sportstar.thehindu.com/cricket/rishabh-pant-128-india-vs-new-zealand-1st-test-focusing-on-being-consistent/article71730883.ece",
-   "title": "Rishabh Pant: Focusing to be more consistent and impactful than just hitting sixes",
-   "summary": "During his 128 off 153 balls, Pant became the first Indian wicketkeeper to score Test centuries in all four SENA (South Africa, England, New Zealand, Australia) countries.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T07:26:55+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "083a32b372771450c2781fa7428067a3cc5d14e0",
-   "source": "racefans",
-   "source_name": "RaceFans",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.racefans.net/2026/11/22/hes-so-far-below-my-level-russells-mistake-in-las-vegas-gp-delights-verstappen/",
-   "title": "“He’s so far below my level”: Russell’s mistake in Las Vegas GP delights Verstappen | Formula 1",
-   "summary": "Max Verstappen said it was \"honestly fantastic\" to see George Russell make a mistake in the Las Vegas Grand Prix after the Mercedes driver criticised him.",
-   "summary_method": "feed",
-   "author": "Keith Collantine",
-   "published_at": "2026-11-22T07:25:24+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "formula 1",
-    "grand prix",
-    "verstappen",
-    "george russell"
-   ]
-  },
-  {
-   "id": "e85f96f11cb5db3eed7414e11741bf3b4438bb09",
-   "source": "racefans",
-   "source_name": "RaceFans",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.racefans.net/2026/11/22/karma-is-a-b-russells-mistake-in-las-vegas-gp-delights-verstappen/",
-   "title": "“Karma is a b****”: Russell’s mistake in Las Vegas GP delights Verstappen | Formula 1",
-   "summary": "Max Verstappen slated George Russell, who criticised him earlier in the Las Vegas Grand Prix: \"He's so far below my level.\"",
-   "summary_method": "feed",
-   "author": "Keith Collantine",
-   "published_at": "2026-11-22T07:25:24+00:00",
-   "fetched_at": "2026-11-22T20:26:17.775061+00:00",
-   "tags": [
-    "formula 1",
-    "grand prix",
-    "verstappen",
-    "george russell"
-   ]
-  },
-  {
-   "id": "66476cd41dfe08c5b900285e99a320b3b3125b62",
-   "source": "skysports-football",
-   "source_name": "Sky Sports",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.skysports.com/watch/video/13615140/real-madrid-2-1-celta-vigo-la-liga-highlights",
-   "title": "Bellingham stars as Real Madrid produce DRAMATIC late comeback against Celta Vigo!",
-   "summary": "Highlights of the La Liga match between Real Madrid and Celta Vigo.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T07:20:00+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "la liga",
-    "real madrid"
-   ]
-  },
-  {
-   "id": "c707f30e08e5c4628fa1c4b4c46039ed0ffdb905",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/cq770yn580j3o?at_medium=RSS&at_campaign=rss",
-   "title": "Who am I? Guess WSL star No 13",
-   "summary": "Work out the identity of today's player in as few attempts as possible.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T07:19:58+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "02ab918996b7fe71d56251939edb957fcb02c316",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/c8752llr1ed1o?at_medium=RSS&at_campaign=rss",
-   "title": "Why Arsenal are behind in race for Champions League spots",
-   "summary": "Arsenal were open about their aim to win the WSL this season but they find themselves well adrift - where have things gone wrong?",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T07:17:10+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "champions league",
-    "arsenal"
-   ]
-  },
-  {
-   "id": "f5d4b81c220f3b5244030643b6e1c8d913edc52e",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwnv45818z59o?at_medium=RSS&at_campaign=rss",
-   "title": "Argentina midfielder Paredes collapses during TV interview",
-   "summary": "World Cup winning midfielder Leandro Paredes collapses while giving a post-match interview minutes after winning a trophy with Boca Juniors.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T07:13:34+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "midfielder"
-   ]
-  },
-  {
-   "id": "0aad87bb58e613ea098dc90c1aa00cce81026264",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/cq0l31gw1809o?at_medium=RSS&at_campaign=rss",
-   "title": "Who am I? Plus today's other quizzes",
-   "summary": "Test your football knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T07:12:55+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "football"
-   ]
-  },
-  {
-   "id": "c3fe6ec22d48f64523045e2fd58d5e9d01689c10",
-   "source": "espncricinfo",
-   "source_name": "ESPNcricinfo",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.cricinfo.com/ci/content/story/1563589.html?ex_cid=OTC-RSS",
-   "title": "Railways T20 debutant Jamshed Alam picks up four wickets in four balls",
-   "summary": "Jamshed Alam becomes the third Indian bowler to take four wickets in four balls in a T20 match, recording the feat in a Syed Mushtaq Ali Trophy match against Saurashtra",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T07:06:54+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "bowler"
-   ]
-  },
-  {
-   "id": "e371d9bea3afe4428588b0c4ef893ca04f714106",
-   "source": "racefans",
-   "source_name": "RaceFans",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.racefans.net/2026/11/22/i-thought-i-was-doing-something-right-why-power-loss-ended-antonellis-win-hopes/",
-   "title": "“I thought I was doing something right”: Why power loss ended Antonelli’s win hopes | Formula 1",
-   "summary": "Andrea Kimi Antonelli explained the sudden loss of power which ended his chances of fighting for victory in the Las Vegas Grand Prix.",
-   "summary_method": "feed",
-   "author": "Keith Collantine",
-   "published_at": "2026-11-22T07:06:44+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "formula 1",
-    "grand prix"
-   ]
-  },
-  {
-   "id": "965932cca892d207f03b542d366e36b8939e830d",
-   "source": "last-word-tennis",
-   "source_name": "Last Word On Tennis",
-   "sport": "tennis",
-   "sports_ok": true,
-   "url": "https://lastwordonsports.com/tennis/2026/11/22/atp-finals-best-bet-zverev-alcaraz/",
-   "title": "ATP Finals Best Bet – Alexander Zverev Vs Carlos Alcaraz",
-   "summary": "This ATP Finals match is the best possible final, given that Alexander Zverev has been dominant against Ben Shelton. Had Zverev and Shelton met again, it would be very, very hard to see how the match would end any other way than with Zverev winning.",
-   "summary_method": "extract",
-   "author": "Matt Zemek",
-   "published_at": "2026-11-22T07:00:32+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "alcaraz",
-    "zverev"
-   ]
-  },
-  {
-   "id": "3dd5cd040ab43ff22c669e093a3990fe8278df85",
-   "source": "skysports-football",
-   "source_name": "Sky Sports",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.skysports.com/football/news/11095/13614990/bruno-fernandes-man-utd-captain-confirms-contract-offer-but-says-negotiations-are-on-hold",
-   "title": "Fernandes: Man Utd have offered new deal but now is not time for talks",
-   "summary": "Bruno Fernandes exclusively told Sky Sports that Manchester United have offered him a new contract but he has put discussions on hold as he insists the club's priority must be returning to winning ways.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T07:00:00+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "manchester united"
-   ]
-  },
-  {
-   "id": "5e99f85c7a814789c4b16107182ef4814133025e",
-   "source": "racefans",
-   "source_name": "RaceFans",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.racefans.net/2026/11/22/leclercs-collision-with-hamilton-was-completely-unacceptable-fumes-vasseur/",
-   "title": "Leclerc’s collision with Hamilton was “completely unacceptable”, fumes Vasseur | Formula 1",
-   "summary": "Ferrari team principal Frederic Vasseur is deeply unhappy about the collision between his two drivers in the Las Vegas Grand Prix.",
-   "summary_method": "feed",
-   "author": "Keith Collantine",
-   "published_at": "2026-11-22T06:50:28+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "formula 1",
-    "grand prix",
-    "hamilton",
-    "leclerc"
-   ]
-  },
-  {
-   "id": "bea4e7adc2cd5c5aa8fffaa66b7ec4ccc91b0967",
-   "source": "racefans",
-   "source_name": "RaceFans",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.racefans.net/2026/11/22/cannot-continue-vasseur-calls-latest-leclerc-hamilton-collision-unacceptable/",
-   "title": "“This cannot continue”: Vasseur calls latest Leclerc-Hamilton collision “unacceptable” | Formula 1",
-   "summary": "Ferrari team principal Frederic Vasseur is deeply unhappy about the collision between his two drivers in the Las Vegas Grand Prix.",
-   "summary_method": "feed",
-   "author": "Keith Collantine",
-   "published_at": "2026-11-22T06:50:28+00:00",
-   "fetched_at": "2026-11-22T20:26:17.775061+00:00",
-   "tags": [
-    "formula 1",
-    "grand prix",
-    "hamilton",
-    "leclerc"
-   ]
-  },
-  {
-   "id": "e00f29d94c83e709f6cd81e7789193b099dce661",
-   "source": "espncricinfo",
-   "source_name": "ESPNcricinfo",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.cricinfo.com/ci/content/story/1563584.html?ex_cid=OTC-RSS",
-   "title": "New Zealand battle to try and save the Test after India batters' record-breaking day",
-   "summary": "India declared their first innings on 720 for 9, 352 runs in front, and then sent back Tom Latham and Henry Nicholls to keep their hopes of going 1-0 up alive",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T06:47:00+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "innings"
-   ]
-  },
-  {
-   "id": "f57c544f5dc257fd859387e0938b8b30cecf4cdb",
-   "source": "bbc-f1",
-   "source_name": "BBC Sport",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cqx2ex25pvn9o?at_medium=RSS&at_campaign=rss",
-   "title": "Verstappen wins extraordinary race as Ferraris collide",
-   "summary": "Red Bull's Max Verstappen wins an extraordinary Las Vegas Grand Prix that featured 34 lead changes and another collision between the Ferraris.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T06:27:06+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "grand prix",
-    "verstappen"
-   ]
-  },
-  {
-   "id": "4657fe3a346e2f76aedfefe1a67b0a164b1a88b1",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/ckqx5w58dgv7o?at_medium=RSS&at_campaign=rss",
-   "title": "'He will see what Man Utd are made of' - Pulis on Pochettino's first game",
-   "summary": "BBC Sport columnist Tony Pulis explains how new Manchester United boss Mauricio Pochettino will prepare for Sunday's game against Liverpool after only a few days with his squad.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T06:21:55+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "liverpool",
-    "manchester united"
-   ]
-  },
-  {
-   "id": "acd8e8da1ebf33b0e01a3b51dc5eb1df2b993868",
-   "source": "racefans",
-   "source_name": "RaceFans",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.racefans.net/2026/11/22/stewards-explains-leclercs-penalty-for-hitting-hamilton/",
-   "title": "Stewards explains Leclerc’s penalty for hitting Hamilton | Formula 1",
-   "summary": "The stewards have explained why they penalised Charles Leclerc for colliding with Lewis Hamilton.",
-   "summary_method": "feed",
-   "author": "Keith Collantine",
-   "published_at": "2026-11-22T06:19:29+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "formula 1",
-    "hamilton",
-    "leclerc"
-   ]
-  },
-  {
-   "id": "c713d0752916f80a6110ff236245c96c7dcb77c2",
-   "source": "the-race",
-   "source_name": "The Race",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.the-race.com/formula-1/our-verdict-f1-crazy-las-vegas-gp-20-plus-lead-changes/",
-   "title": "Our  verdict on crazy Las Vegas GP with 20-plus lead changes",
-   "summary": "Our verdict on a wild Las Vegas F1 race, which will go down as a thriller for the right - and the wrong - reasons",
-   "summary_method": "feed",
-   "author": "The Race Team",
-   "published_at": "2026-11-22T06:18:34+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "8c85cf0895250ddf7eaf0f688c86709aa0cae2cf",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-previews/sa-vs-ban-2026-second-test-match-preview/",
-   "title": "SA vs BAN 2026: Second Test match preview",
-   "summary": "Temba Bavuma has been ruled out of the series and the Proteas will now be led by Aiden Markram.",
-   "summary_method": "feed",
-   "author": "chirayu_jain",
-   "published_at": "2026-11-22T06:14:24+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "test match"
-   ]
-  },
-  {
-   "id": "3d042d06ecb4e2252626467335bb5b71f8bc58b1",
-   "source": "guardian-f1",
-   "source_name": "The Guardian",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.theguardian.com/sport/live/2026/nov/22/las-vegas-grand-prix-formula-one-2026-race-updates-live",
-   "title": "Max Verstappen wins Las Vegas Grand Prix: Formula One 2026 – as it happened",
-   "summary": "Lap 2/50 Oscar Piastri has done some fast overtaking, moving himself up from 17 to 12, now sitting behind Carlos Sainz.",
-   "summary_method": "feed",
-   "author": "Krishani Dhanji",
-   "published_at": "2026-11-22T06:14:07+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "formula one",
-    "grand prix",
-    "verstappen",
-    "piastri"
-   ]
-  },
-  {
-   "id": "1ee116d7051930c3af7d80c29f5067bed3ccf8c5",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/nz-vs-ind-2026-new-zealand-vs-india-highlights-review-1st-test-day-4-3596/",
-   "title": "NZ vs IND 2026: New Zealand vs India Highlights & Review – 1st Test, Day 4",
-   "summary": "Team India needs 8 wickets to register a famous win in Wellington.",
-   "summary_method": "feed",
-   "author": "vishal_jagtap",
-   "published_at": "2026-11-22T06:10:29+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "3d181a51413a9b59012ca2cef8344b9545395f52",
-   "source": "sportstar-cricket",
-   "source_name": "Sportstar",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://sportstar.thehindu.com/cricket/india-vs-new-zealand-first-test-day-4-report-score-summary/article71730745.ece",
-   "title": "India vs New Zealand, 1st Test: Conway-Ravindra resistance sets up gripping finale as records tumble on Day 4",
-   "summary": "At the close of the penultimate day, New Zealand was 119 for two after India declared at a gargantuan 720 for nine, leaving the host 233 behind.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T06:10:28+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "227fbc3de94a473b41e60ae933f89c2d52c9aef8",
-   "source": "guardian-f1",
-   "source_name": "The Guardian",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.theguardian.com/sport/2026/nov/22/max-verstappen-touches-perfection-in-dramatic-las-vegas-grand-prix-win",
-   "title": "Max Verstappen touches perfection in dramatic Las Vegas Grand Prix win",
-   "summary": "Max Verstappen won the Las Vegas Grand Prix with a remarkable, determined drive for Red Bull. He did battle in a thrilling contest where the lead changed 35 times but the Dutchman remained absolutely indomitable, his skill and racecraft unmatched. His margin at the flag was just six-tenths of a second over the McLaren of Lando Norris, with the latter’s teammate Oscar Piastri finishing in third. Kimi Antonelli, who was in the fight, was fourth and Alpine’s Pierre Gasly in fifth.",
-   "summary_method": "feed",
-   "author": "Giles Richards in Las Vegas",
-   "published_at": "2026-11-22T06:08:03+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "grand prix",
-    "verstappen",
-    "lando norris",
-    "piastri",
-    "mclaren"
-   ]
-  },
-  {
-   "id": "a80707578a6e0d60525cbf27756fdff2c7691796",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/he-will-come-for-sure-srh-teammate-confirms-pat-cummins-availability-for-ipl-2027-6278/",
-   "title": "'He will come for sure' - SRH teammate confirms Pat Cummins availability for IPL 2027",
-   "summary": "A senior Sunrisers Hyderabad player has confirmed Pat Cummins will feature in IPL 2027, even as Sandpapergate scrutiny surrounds the Australian captain.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-22T06:03:30+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "pat cummins"
-   ]
-  },
-  {
-   "id": "32375584590a9044811df240f148945d2944bfcd",
-   "source": "the-race",
-   "source_name": "The Race",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.the-race.com/formula-1/f1-las-vegas-gp-max-verstappen-wins-ferrari-drivers-collide/",
-   "title": "Verstappen wins breathless Las Vegas GP as Ferraris collide",
-   "summary": "Max Verstappen delivered a masterclass to win a peloton-style Las Vegas GP, while George Russell crashed and the Ferrari drivers collided",
-   "summary_method": "feed",
-   "author": "Jack Benyon",
-   "published_at": "2026-11-22T05:58:27+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "verstappen",
-    "george russell"
-   ]
-  },
-  {
-   "id": "f654fb5f1711331426302e13b33626281918b19a",
-   "source": "racefans",
-   "source_name": "RaceFans",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.racefans.net/2026/11/22/verstappen-leads-parade-of-position-swapping-to-win-in-las-vegas/",
-   "title": "Verstappen leads parade of position-swapping to win in Las Vegas | 2026 Las Vegas Grand Prix report",
-   "summary": "Max Verstappen scored his third grand prix victory of the season in a Las Vegas Grand Prix which was dominated by 'yo-yo' position swaps.",
-   "summary_method": "feed",
-   "author": "Keith Collantine",
-   "published_at": "2026-11-22T05:54:06+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "grand prix",
-    "verstappen"
-   ]
-  },
-  {
-   "id": "7c4a8be537d53722d53067bd64df66abfa07c89b",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-appeal/ipl-2027-3-dc-players-who-should-not-have-been-retained-7878/",
-   "title": "IPL 2027: 3 DC players who should not have been retained",
-   "summary": "Delhi Capitals head into the IPL 2027 mini-auction with only ₹39.5 crore left and nine slots to fill, raising questions about some of their retention calls.",
-   "summary_method": "feed",
-   "author": "vishal_jagtap",
-   "published_at": "2026-11-22T05:50:30+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "4d6a96860c9cc5578ba0612333df1cad516d8939",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/sunil-gavaskar-gives-standing-ovation-to-pant-from-commentary-box-after-wellington-century/",
-   "title": "Sunil Gavaskar gives standing ovation to Pant from commentary box after Wellington century",
-   "summary": "Sunil Gavaskar rose to applaud Rishabh Pant's hundred from the commentary box at Basin Reserve, a moment that drew attention given his earlier criticism during the 2024-25 BGT.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-22T05:45:48+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "ab2cbc41010a91d2d1ac768b0cce50aee1fe2d45",
-   "source": "autosport-f1",
-   "source_name": "Autosport",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.autosport.com/f1/news/f1-las-vegas-gp-report/10876677/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "title": "F1 Las Vegas GP: Verstappen wins thriller as Russell hits the wall late on",
-   "summary": "Max Verstappen won a wild Las Vegas Grand Prix, holding off both Mercedes drivers as Formula 1’s ‘yo-yo’ racing returned – with no Silver Arrow on the eventual podium.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T05:45:47+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "formula 1",
-    "grand prix",
-    "verstappen"
-   ]
-  },
-  {
-   "id": "b498a657dceaf7dc06968023061588f01ec78d0b",
-   "source": "the-race",
-   "source_name": "The Race",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.the-race.com/formula-1/f1-2026-las-vegas-grand-prix-race-result/",
-   "title": "F1 2026 Las Vegas Grand Prix race result",
-   "summary": "The complete race result from the 50-lap F1 2026 Las Vegas GP",
-   "summary_method": "feed",
-   "author": "The Race Team",
-   "published_at": "2026-11-22T05:39:05+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "grand prix"
-   ]
-  },
-  {
-   "id": "249adc2b5a1d08a5603d02d6b8e1a1cb09eb7879",
-   "source": "racefans",
-   "source_name": "RaceFans",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.racefans.net/2026/11/22/vote-for-your-2026-las-vegas-grand-prix-driver-of-the-weekend/",
-   "title": "Vote for your 2026 Las Vegas Grand Prix Driver of the Weekend | Formula 1",
-   "summary": "Who was the best driver during the 2026 Las Vegas Grand Prix weekend? Compare how they did and vote for the best.",
-   "summary_method": "feed",
-   "author": "Keith Collantine",
-   "published_at": "2026-11-22T05:38:07+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "formula 1",
-    "grand prix"
-   ]
-  },
-  {
-   "id": "a6a31dae0af854e433a994aafef8002225d611ed",
-   "source": "racefans",
-   "source_name": "RaceFans",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.racefans.net/2026/11/22/2026-las-vegas-grand-prix-race-result-and-championship-points/",
-   "title": "2026 Las Vegas Grand Prix race result and championship points | Formula 1",
-   "summary": "Max Verstappen won the Las Vegas Grand Prix for Red Bull and closed to within 100 points of champion Andrea Kimi Antonelli.",
-   "summary_method": "feed",
-   "author": "Keith Collantine",
-   "published_at": "2026-11-22T05:37:01+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "formula 1",
-    "grand prix",
-    "verstappen"
-   ]
-  },
-  {
-   "id": "d1fe47dfae083bf12a79e9337a2dd8b373816a38",
-   "source": "sportstar-cricket",
-   "source_name": "Sportstar",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://sportstar.thehindu.com/cricket/india-vs-new-zealand-first-test-day-4-live-score-updates-commentary-highlights/article71729394.ece",
-   "title": "India vs New Zealand, 1st Test Day 4 Highlights: NZ finishes on 119/2 (45), trails by 233 runs",
-   "summary": "Follow Sportstar’s highlights of Day 4 of the first Test between India and New Zealand in Wellington.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T05:35:16+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "439c49a5b28c6464488586407c99c0eb3e1001e9",
-   "source": "racefans",
-   "source_name": "RaceFans",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.racefans.net/2026/11/22/rate-the-race-2026-las-vegas-grand-prix/",
-   "title": "Rate the race: 2026 Las Vegas Grand Prix | Formula 1",
-   "summary": "What did you think of today's race? Share your verdict on the 2026 Las Vegas Grand Prix.",
-   "summary_method": "feed",
-   "author": "Keith Collantine",
-   "published_at": "2026-11-22T05:32:37+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "formula 1",
-    "grand prix"
-   ]
-  },
-  {
-   "id": "a193d24a2158131da5a4cbfb200ffe344735758a",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/mi-emirates-open-ilt20-2026-with-52-run-win-over-desert-vipers-4793/",
-   "title": "MI Emirates open ILT20 2026 with 52-run win over Desert Vipers",
-   "summary": "Kusal Perera's 58 off 40 balls and a 94-run opening stand powered MI Emirates to 174/8, before Chris Jordan and Zahoor Khan dismissed the Vipers for 122 at Dubai International Stadium.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-22T05:18:11+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "8a2c0c094c343ce84219dc5108b692aaed5a4593",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/ckzd9n5j9mj9o?at_medium=RSS&at_campaign=rss",
-   "title": "Wales boss Wilkinson rules out Fishlock return",
-   "summary": "Rhian Wilkinson has not considered asking Jess Fishlock to come out of retirement for the Women's World Cup play-off final against Norway.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T05:12:04+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "d8d33531460e12990e54510d0e8ecc8c5f672708",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/ipl-2027-paras-mhambrey-to-take-charge-as-punjab-kings-bowling-coach-2817/",
-   "title": "IPL 2027: Paras Mhambrey to take charge as Punjab Kings bowling coach",
-   "summary": "The 54-year-old Mumbaikar joins a Punjab Kings setup led by Ricky Ponting and Shreyas Iyer, filling the vacancy left by James Hopes.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-22T05:04:41+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "df60f0f10548f07e095765d1f9e455eab3f6b467",
-   "source": "racefans",
-   "source_name": "RaceFans",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.racefans.net/2026/11/22/2026-las-vegas-grand-prix-in-pictures/",
-   "title": "2026 Las Vegas Grand Prix in pictures | F1 Pictures",
-   "summary": "The 2026 Las Vegas Grand Prix at Las Vegas Strip Circuit in pictures.",
-   "summary_method": "feed",
-   "author": "Keith Collantine",
-   "published_at": "2026-11-22T05:00:54+00:00",
-   "fetched_at": "2026-11-22T20:26:17.775061+00:00",
-   "tags": [
-    "grand prix"
-   ]
-  },
-  {
-   "id": "0f5779e6df9709c2f089de9b292d896fa2bf2dc7",
-   "source": "sportstar-cricket",
-   "source_name": "Sportstar",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://sportstar.thehindu.com/cricket/india-highest-test-score-in-new-zealand-wellington-2026/article71729576.ece",
-   "title": "India achieves third highest total in Tests",
-   "summary": "India is in a position of command in the first Test, have secured after bowling out New Zealand for 368.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T04:59:17+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "a8dc59a38f12bcfd5ffefa862c57e76f0238ffa9",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/we-feel-like-we-are-underdogs-robin-uthappa-opens-up-after-joining-as-mumbai-indians-batting-coach-1890/",
-   "title": "'We feel like we are underdogs' — Robin Uthappa opens up after joining as Mumbai Indians' batting coach",
-   "summary": "Robin Uthappa, 41, has been appointed Mumbai Indians' batting coach for the 2027 IPL season, joining a revamped support staff under new head coach Kieron Pollard.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-22T04:39:57+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "ac5418b3153776becefe8c3302a0fd65d22f29b8",
-   "source": "sportstar-cricket",
-   "source_name": "Sportstar",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://sportstar.thehindu.com/cricket/josh-hazlewood-usman-khawaja-australia-sandpaper-gate-ball-tampering-scandal/article71730632.ece",
-   "title": "Hazlewood: I was never close with Khawaja but we were both professional",
-   "summary": "Hazlewood suggested his limited ⁠interaction with Khawaja outside the team environment may explain why he was unaware of any discussions.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T04:30:39+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "8501936ef1cb3f2135c17b6ebe19c7e385b55319",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/watch-dhruv-jurels-diving-catch-with-stunning-reflexes-removes-henry-nicholls-in-wellington-test-6209/",
-   "title": "WATCH: Dhruv Jurel's diving catch with stunning reflexes removes Henry Nicholls in Wellington Test",
-   "summary": "Wicketkeeper Dhruv Jurel pouched a sharp diving catch to dismiss Henry Nicholls for 31 off Prasidh Krishna's bowling in the first Test at Basin Reserve, Wellington.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-22T04:10:28+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "884d34a0745a057990c0f7ef9a67638cd67812da",
-   "source": "guardian-football",
-   "source_name": "The Guardian",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.theguardian.com/football/2026/nov/21/nwsl-championship-washington-spirit-kansas-city-current",
-   "title": "Champion’s corner: KC Current win first NWSL Championship with 2-1 stunner over Spirit",
-   "summary": "It took five years, 90 minutes and a goal for the ages, but the Kansas City Current have their first-ever NWSL championship. Riding a wave of momentum created by a 54th-minute Olimpico from midfielder Vanessa DiBernardo, and capping it off with an all-important breakaway winner from Debinha, the Current silenced the partisan, sellout crowd at the heavily-favored Washington Spirit’s home ground with a 2-1 victory on Saturday.",
-   "summary_method": "feed",
-   "author": "Pablo Iglesias Maurer at Audi Field",
-   "published_at": "2026-11-22T03:55:43+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "midfielder"
-   ]
-  },
-  {
-   "id": "40930654d0e407d6f916289c594b002bd58b411b",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/rishabh-pant-breaks-into-joint-second-for-most-test-centuries-scored-with-a-six/",
-   "title": "Rishabh Pant breaks into joint-second for most Test centuries scored with a six",
-   "summary": "Rishabh Pant reached his ninth Test century at Basin Reserve with a six off Glenn Phillips, moving level with Ken Barrington on four such hundreds.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-22T03:46:15+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "ef2cf81792621968d54de425edfbf21671771a9a",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/social-tracker-cricket/watch-akash-deep-entertains-with-two-consecutive-sixes-in-wellington-test/",
-   "title": "WATCH: Akash Deep entertains with two consecutive sixes in Wellington Test",
-   "summary": "The India pacer produced a brief but lively cameo at Basin Reserve, smashing two sixes off consecutive balls before India declared at 720/9 in the 1st Test against New Zealand.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-22T03:23:39+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "63782c72fda2f2fbec3b33c2cb831f762b0f9c31",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/mushfiqur-rahim-ruled-out-of-second-test-against-south-africa-due-to-groin-injury/",
-   "title": "Mushfiqur Rahim ruled out of second Test against South Africa due to groin injury",
-   "summary": "Bangladesh batter Mushfiqur Rahim has been ruled out of the second Test against South Africa at Centurion starting November 23 after sustaining a groin injury during the first Test in Johannesburg.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-22T03:22:26+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "batter"
-   ]
-  },
-  {
-   "id": "02708ca4496cf8bfb89403347ba0d80050334ee1",
-   "source": "guardian-football",
-   "source_name": "The Guardian",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.theguardian.com/football/2026/nov/21/lionel-messi-red-card-controversy-inter-miami-columbus-crew-mls-playoffs",
-   "title": "Lionel Messi at center of red-card controversy as Inter Miami face early MLS playoff exit",
-   "summary": "Columbus Crew coach Laurent Courtois said Lionel Messi should have been sent off after throwing a ball into an opponent’s face as Inter Miami crashed to a 3-0 defeat in the MLS Cup playoffs on Saturday. Messi’s frustration boiled over on the stroke of half-time when he hurled a throw-in into the face of Columbus forward Gonzalo Tapia, with 10-man Miami trailing 1-0 at the time.",
-   "summary_method": "feed",
-   "author": "Guardian Staff",
-   "published_at": "2026-11-22T03:01:55+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "lionel messi"
-   ]
-  },
-  {
-   "id": "c2df3bc733961cfb237b952a2f00442ac4021929",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/india-rewrite-record-books-against-new-zealand-becomes-first-team-to-achieve-rare-partnership-feat-0107/",
-   "title": "India rewrite record books against New Zealand, becomes first team to achieve rare partnership feat",
-   "summary": "India declared at 720/9, surpassing West Indies' 660/5 to set the highest innings total in NZ Test history and becoming the first team twice to post 50-plus partnerships across seven wickets.",
-   "summary_method": "feed",
-   "author": "vishal_jagtap",
-   "published_at": "2026-11-22T02:43:23+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "innings"
-   ]
-  },
-  {
-   "id": "5b4f0aacd0265c754cb590e8cbba6d6f37e835c5",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/hes-totally-reliable-sunil-gavaskar-lauds-shubman-gill-as-indias-batters-dominate-in-wellington-test/",
-   "title": "'He's totally reliable' – Sunil Gavaskar lauds Shubman Gill as India's batters dominate in Wellington Test",
-   "summary": "The legendary commentator highlighted Gill's confidence and composure during India's strong batting performance at Basin Reserve.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-22T02:19:25+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "6adb88a2b67d526b38851cc0c6c74a2dc7a6507a",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/india-post-third-highest-test-total-in-history-with-mammothscore-against-new-zealand/",
-   "title": "India post third-highest Test total in history with 720/9 declaration against New Zealand",
-   "summary": "India's 720/9 declared at Basin Reserve is the third-highest innings total in their Test history and the highest score ever recorded at Wellington.",
-   "summary_method": "feed",
-   "author": "vishal_jagtap",
-   "published_at": "2026-11-22T01:58:21+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "innings"
-   ]
-  },
-  {
-   "id": "dcf1072c191c8ac9cfdb299362a0b2442e99c94e",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/my-parents-came-over-from-india-last-night-nikhil-chaudhary-after-player-of-the-match-heroics-at-mcg-9524/",
-   "title": "'My parents came over from India last night' - Nikhil Chaudhary after Player of the Match heroics at MCG",
-   "summary": "The 30-year-old Indian-born all-rounder scored 66 off 38 deliveries and took 2 for 21 as Australia defeated England by three wickets at the Melbourne Cricket Ground.",
-   "summary_method": "feed",
-   "author": "vishal_jagtap",
-   "published_at": "2026-11-22T01:43:00+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "cricket"
-   ]
-  },
-  {
-   "id": "f522cf73a5abec98cc644297091733b50c31eba1",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/social-tracker-cricket/picked-ahead-of-siraj-anshul-kamboj-impresses-with-the-bat-in-wellington-test/",
-   "title": "Picked ahead of Siraj, Anshul Kamboj impresses with the bat in Wellington Test",
-   "summary": "Deployed as nightwatchman at the Basin Reserve, Anshul Kamboj survived a DRS review and batted alongside Rishabh Pant as India built a commanding lead in the 1st Test.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-22T01:21:57+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "a03102467766a5314d16216599cc84af415ab452",
-   "source": "sportstar-cricket",
-   "source_name": "Sportstar",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://sportstar.thehindu.com/cricket/india-vs-new-zealand-rishabh-pant-ninth-test-hundred/article71729587.ece",
-   "title": "India vs New Zealand: Rishabh Pant becomes first visiting wicket-keeper to score Test hundreds in all SENA countries",
-   "summary": "Pant also moved to second on the list for most sixes in Tests (108), surpassing Brendon Mccullum. The 29-year-old is only behind Ben Stokes, who leads the way with 138 sixes.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T01:13:41+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "wicket",
-    "ben stokes"
-   ]
-  },
-  {
-   "id": "2ae195306400ff75ebecdbb4940923afe10268e2",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/ambati-rayudu-explains-why-csk-are-struggling-to-keep-pace-with-modern-t20-cricket-9735/",
-   "title": "Ambati Rayudu explains why CSK are struggling to keep pace with modern T20 cricket",
-   "summary": "Former CSK batter Ambati Rayudu has criticised the franchise's approach to player development.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-22T01:10:32+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "cricket",
-    "batter"
-   ]
-  },
-  {
-   "id": "ec492209abe9a15151febce902cab2ba5b53e2cf",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/india-register-their-highest-total-in-tests-against-new-zealand-9852/",
-   "title": "India register their highest total in Tests against New Zealand",
-   "summary": "India posted 629/6 at Basin Reserve in Wellington to surpass their previous best of 583/7d against New Zealand, set at Ahmedabad in 1999.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-22T01:00:53+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "ed365617f5e8df121d97a7f6df747a7a100164d0",
-   "source": "last-word-tennis",
-   "source_name": "Last Word On Tennis",
-   "sport": "tennis",
-   "sports_ok": true,
-   "url": "https://lastwordonsports.com/tennis/2026/11/21/why-does-ben-shelton-trouble-carlos-alcaraz-so-much/",
-   "title": "Why Does Ben Shelton Trouble Carlos Alcaraz So Much?",
-   "summary": "Carlos Alcaraz has developed into one of the most complete players in tennis, capable of overwhelming opponents with power, defending seemingly impossible positions and producing shots that most professionals would not even consider attempting, yet whenever he faces Ben Shelton, much of that remarkable variety becomes surprisingly difficult to express, largely because the American possesses a weapon capable of preventing the Spaniard from establishing the tennis match he actually wants to play.",
-   "summary_method": "extract",
-   "author": "Jack Beatnik",
-   "published_at": "2026-11-22T00:44:45+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "alcaraz"
-   ]
-  },
-  {
-   "id": "a7fd1386db0dc64f517008470b61aaa452ebb2b2",
-   "source": "last-word-tennis",
-   "source_name": "Last Word On Tennis",
-   "sport": "tennis",
-   "sports_ok": true,
-   "url": "https://lastwordonsports.com/tennis/2026/11/21/atp-finals-final-prediction-zverev-alcaraz/",
-   "title": "ATP Finals Final Prediction: Alexander Zverev vs Carlos Alcaraz",
-   "summary": "The final professional tennis match of the 2026 season will be a battle between the #1 and #3 players in the world, at the ATP Finals in Turin. The head-to-head in this rivalry is actually a lot closer than most would imagine, given that Alcaraz has won four of the last five meetings.",
-   "summary_method": "extract",
-   "author": "Yesh Ginsburg",
-   "published_at": "2026-11-22T00:28:49+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "alcaraz",
-    "zverev"
-   ]
-  },
-  {
-   "id": "35a5b091c8d32173777c96979fa631a962ae61a4",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/rishabh-pant-moves-past-brendon-mccullum-on-all-time-test-six-hitting-list-4019/",
-   "title": "Rishabh Pant moves past Brendon McCullum on all-time Test six-hitting list",
-   "summary": "Rishabh Pant struck an unbeaten 103 at Wellington's Basin Reserve to move to 108 Test sixes, overtaking Brendon McCullum's tally of 107 and climbing to second on the all-time list.",
-   "summary_method": "feed",
-   "author": "vishal_jagtap",
-   "published_at": "2026-11-22T00:19:57+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "a76ccf4fb13b85e4b140b31cdca8c57b609582ea",
-   "source": "last-word-tennis",
-   "source_name": "Last Word On Tennis",
-   "sport": "tennis",
-   "sports_ok": true,
-   "url": "https://lastwordonsports.com/tennis/2026/11/21/carlos-alcaraz-vs-alexander-zverev-atp-finals-final-match-time-how-to-watch-and-match-details/",
-   "title": "Carlos Alcaraz vs Alexander Zverev: ATP Finals Final Match Time, How to Watch and Match Details",
-   "summary": "The final match of the 2026 ATP season is set, with Carlos Alcaraz and Alexander Zverev set to face off for the title in Turin at the year-end championships. Alcaraz will look to end his season on the highest of highs after what has arguably been the most difficult year of his career, one that saw him miss almost half the season due to a wrist injury.",
-   "summary_method": "extract",
-   "author": "Zain Mustafa",
-   "published_at": "2026-11-22T00:14:56+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "alcaraz",
-    "zverev"
-   ]
-  },
-  {
-   "id": "5fa2b57c0dac9ce15ea0c46f7dea04b6c61a2bff",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/videos/cm5y149qg4yqo?at_medium=RSS&at_campaign=rss",
-   "title": "'Unbelievable' - how Spurs teenager Williams-Barnett impressed on first start",
-   "summary": "Match of the Day pundit Joe Hart explains how teenager Luca Williams-Barnett caused problems for Ipswich Town on his first Premier League start for Tottenham in their 2-0 home win.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T00:13:01+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "premier league",
-    "tottenham"
-   ]
-  },
-  {
-   "id": "5c96912fb05ca94e7d6dc71d3dea361baa659228",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/videos/cme3dvk1kzgqo?at_medium=RSS&at_campaign=rss",
-   "title": "I wish referee had opportunity to see 'handball' again - Hart",
-   "summary": "Match of the Day pundits Joe Hart and Alan Shearer disagree with Morgan Rogers being penalised for handball, as the Chelsea forward \"didn't make himself bigger\" with the use of his arms in his side's 4-1 defeat to Leeds United in the Premier League.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T00:08:13+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "premier league",
-    "chelsea"
-   ]
-  },
-  {
-   "id": "75f03e96547d10d63a7892316a9e57a844c90345",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/ckzd930mjp1po?at_medium=RSS&at_campaign=rss",
-   "title": "Naderi's 'lucky punch' keeps Rangers in touch",
-   "summary": "On a Saturday laden with Scottish Premiership goals, Ryan Naderi's was far from the most impressive - but vital for Rangers all the same.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T00:01:31+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "f31f8aff8df5f829363aa5a0125fa1e39d672654",
-   "source": "bbc-cricket",
-   "source_name": "BBC Sport",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242445?at_medium=RSS&at_campaign=rss",
-   "title": "McGrath stars as Strikers beat Heat - WBBL scorecard",
-   "summary": "Latest scorecard from the Women's Big Bash League match between Brisbane Heat and Adelaide Strikers at Brisbane's Allan Border Field.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T00:00:00+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "big bash"
-   ]
-  },
-  {
-   "id": "65029ab970afe32c4c2796fd81033f55c11b4dcd",
-   "source": "bbc-cricket",
-   "source_name": "BBC Sport",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242446?at_medium=RSS&at_campaign=rss",
-   "title": "Lightning prevents Stars-Renegades result - WBBL scorecard",
-   "summary": "Latest scorecard from the Women's Big Bash League match between Melbourne Stars and Melbourne Renegades at Melbourne's Junction Oval.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-22T00:00:00+00:00",
-   "fetched_at": "2026-11-22T20:26:17.775061+00:00",
-   "tags": [
-    "big bash"
-   ]
-  },
-  {
-   "id": "000236b5fd473954d111aca74799fa52797b73ad",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/videos/c6n83rrknrj2o?at_medium=RSS&at_campaign=rss",
-   "title": "London City keep up title hunt with emphatic win over Crystal Palace",
-   "summary": "London City Lionesses stay in the hunt for the Women's Super League title, with a statement second-half performance to give them a 6-2 win over Crystal Palace.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-21T23:14:10+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "fc5279097272c7fd2e9fb08885ba29112c1dada1",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm9w98y28djno?at_medium=RSS&at_campaign=rss",
-   "title": "'They looked like a team again' - Hearts  roar back with Dundee demolition",
-   "summary": "After a worrying week before the international break, Hearts respond is style by thrashing Dundee 8-0 at Dens Park.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-21T22:45:05+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "770202ad65ffd696bef5558504b1c30ca0165e5d",
-   "source": "tennis-majors",
-   "source_name": "Tennis Majors",
-   "sport": "tennis",
-   "sports_ok": true,
-   "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/deserved-to-lose-medvedev-bows-to-a-zverev-who-wont-be-broken-867636.html",
-   "title": "“Deserved to lose”: Medvedev bows to a Zverev who won’t be broken",
-   "summary": "Daniil Medvedev did not look for excuses after his 7-6(0), 6-4 defeat by Alexander Zverev in the ATP Finals semi-finals in Turin. The German, unbroken all week and already focused on Carlos Alcaraz, looked back on the Melbourne loss that set his season in motion.",
-   "summary_method": "feed",
-   "author": "Cédric Rouquette",
-   "published_at": "2026-11-21T22:35:27+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "alcaraz",
-    "medvedev",
-    "zverev"
-   ]
-  },
-  {
-   "id": "9a4b710c48fc80caf08f30790f12f105e3643df0",
-   "source": "guardian-cricket",
-   "source_name": "The Guardian",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.theguardian.com/sport/2026/nov/22/i-didnt-know-former-australian-test-coach-darren-lehmann-denies-any-knowledge-of-sandpaper-use",
-   "title": "‘I didn’t know’: former Australia Test coach Darren Lehmann denies any knowledge of sandpaper use",
-   "summary": "Darren Lehmann has denied knowledge of a plan to use sandpaper to alter the ball during Australia’s Test tour of South Africa in 2018, contradicting Cameron Bancroft’s claims. The former Australian Test coach was implicated in Bancroft’s 4,000-plus word statement on the events that led to the Western Australian being busted on-field with sandpaper down his trousers in Cape Town.",
-   "summary_method": "feed",
-   "author": "Australian Associated Press",
-   "published_at": "2026-11-21T22:18:14+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": []
-  },
-  {
-   "id": "a7a53182c2453b526e67bf5f86066f470d007a00",
-   "source": "skysports-football",
-   "source_name": "Sky Sports",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.skysports.com/football/news/11095/13615058/luca-williams-barnett-tottenham-boss-roberto-de-zerbi-compares-teenager-to-lamine-yamal-after-ipswich-heroics",
-   "title": "De Zerbi compares Williams-Barnett to Lamine Yamal - who is Spurs teen?",
-   "summary": "Tottenham boss Roberto De Zerbi was not surprised by a dazzling full-debut display from “special” talent Luca Williams-Barnett and compared the 18-year-old to Barcelona’s Lamine Yamal after Saturday’s 2-0 win over Ipswich.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-21T22:15:00+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "tottenham",
-    "barcelona"
-   ]
-  },
-  {
-   "id": "577a9dcad25d8f411525cb12f4aeae755f2e93b0",
-   "source": "tennis-majors",
-   "source_name": "Tennis Majors",
-   "sport": "tennis",
-   "sports_ok": true,
-   "url": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/he-just-became-more-consistent-medvedev-on-what-has-changed-in-zverev-867627.html",
-   "title": "“He just became more consistent”: Medvedev on what has changed in Zverev",
-   "summary": "Beaten 7-6(0), 6-4 by Alexander Zverev in the ATP Finals semi-finals in Turin, Daniil Medvedev explained why he sees the world No. 1 as a more consistent player rather than a more aggressive one, and refused to put a label on his own game.",
-   "summary_method": "feed",
-   "author": "Cédric Rouquette",
-   "published_at": "2026-11-21T21:59:43+00:00",
-   "fetched_at": "2026-11-22T08:33:37.637210+00:00",
-   "tags": [
-    "medvedev",
-    "zverev"
-   ]
-  },
-  {
-   "id": "ed93dda808e18096a7e19232411ed46d00b184b3",
-   "source": "skysports-football",
-   "source_name": "Sky Sports",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.skysports.com/football/rangers-vs-aberdeen/report/578619",
-   "title": "Rangers edge Aberdeen in five-goal thriller to cut Celtic's Premiership lead",
-   "summary": "Rangers are just one point behind in the Premiership title race after a dramatic fightback against a rejuvenated Aberdeen.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-21T21:50:00+00:00",
-   "fetched_at": "2026-11-24T23:11:39.158212+00:00",
-   "tags": []
-  },
-  {
-   "id": "64c07d378a5a1c1329923e70e2fd53970df649d3",
-   "source": "guardian-football",
-   "source_name": "The Guardian",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.theguardian.com/football/2026/nov/21/david-raya-shoulder-injury-arsenal-newcastle-mikel-arteta",
-   "title": "‘Obviously it’s not good’: Arteta sweating over David Raya’s fitness after injury",
-   "summary": "Arsenal were left sweating on the fitness of their goalkeeper David Raya after the Spaniard was forced off with a shoulder injury during the second half of the 2-2 draw at Newcastle on Saturday evening. It left Mikel Arteta’s side six points clear of Brighton and Manchester City at the top of the Premier League but Arsenal’s manager was more concerned about Raya following an accidental collision with Newcastle’s William Osula.",
-   "summary_method": "feed",
-   "author": "Louise Taylor at St James' Park",
-   "published_at": "2026-11-21T21:48:21+00:00",
-   "fetched_at": "2026-11-22T20:26:17.775061+00:00",
-   "tags": [
-    "premier league",
-    "arsenal",
-    "manchester city"
    ]
   }
  ]
