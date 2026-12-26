@@ -1,7 +1,362 @@
 {
- "generated_at": "2026-12-25T19:25:33.311939+00:00",
- "count": 4227,
+ "generated_at": "2026-12-26T07:40:02.657592+00:00",
+ "count": 4192,
  "items": [
+  {
+   "id": "c2c4706e39562c95b636b15e6a2b80215120badd",
+   "source": "tennis-majors",
+   "source_name": "Tennis Majors",
+   "sport": "tennis",
+   "sports_ok": true,
+   "url": "https://www.tennismajors.com/atp/26-december-1947-on-this-day-jack-kramer-played-his-first-proffesional-match-313607.html",
+   "title": "December 26, 1947: The day reigning Wimbledon and US Nationals champ Jack Kramer played his first professional match",
+   "summary": "Every day, Tennis Majors goes back in time to look back on a significant event for the tennis world.",
+   "summary_method": "feed",
+   "author": "Alexandre Sokolowski",
+   "published_at": "2026-12-26T17:32:00+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": [
+    "tennis",
+    "wimbledon"
+   ]
+  },
+  {
+   "id": "4c873ae187e241c461acadfa7575b4c47d84fc69",
+   "source": "sportstar-cricket",
+   "source_name": "Sportstar",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://sportstar.thehindu.com/cricket/australia-vs-new-zealand-third-3rd-test-day-1-aus-v-nz-rain-delay-spoilsport-cricket-news/article71858557.ece",
+   "title": "AUS vs NZ: Australia slumps to 81-3 as rain plays spoilsport on Day 1 of third New Zealand Test",
+   "summary": "Only 29 overs were possible at the Melbourne Cricket Ground, disappointing 83,620 fans after Black Caps skipper Tom Latham won the toss and sent the host in.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-26T06:58:05+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": [
+    "cricket"
+   ]
+  },
+  {
+   "id": "4105d075aaee84e58603b23c539b8ec2a9f81e2d",
+   "source": "crictracker",
+   "source_name": "CricTracker",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.crictracker.com/cricket-news/shraddha-pokharkars-spell-scripts-history-for-maharashtra-in-senior-womens-one-day-trophy/",
+   "title": "Shraddha Pokharkar's 8/9 spell scripts history for Maharashtra in Senior Women's One-Day Trophy",
+   "summary": "The 30-year-old former RCB pacer dismantled Odisha for 39 in the Senior Women's One-Day Trophy, recording the second-best bowling figures in women's List A cricket history.",
+   "summary_method": "feed",
+   "author": "vishal_jagtap",
+   "published_at": "2026-12-26T06:58:03+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": [
+    "cricket"
+   ]
+  },
+  {
+   "id": "7898ed83131dabbd06f98f82fee9b212cdfddf62",
+   "source": "crictracker",
+   "source_name": "CricTracker",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.crictracker.com/cricket-news/smriti-mandhana-77-runs-away-from-historic-5000-t20i-milestone-as-javed-akhtar-sends-special-message-9048/",
+   "title": "Smriti Mandhana 77 runs away from historic 5,000 T20I milestone as Javed Akhtar sends special message",
+   "summary": "Standing at 4,923 runs from 182 T20I matches, Smriti Mandhana needs just 77 more to become the first cricketer across men's and women's cricket to reach 5,000 T20I runs.",
+   "summary_method": "feed",
+   "author": "pranav_ranjith",
+   "published_at": "2026-12-26T06:51:57+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": [
+    "cricket"
+   ]
+  },
+  {
+   "id": "e663b0472579b15a99198906b6cb5a5d07c9a478",
+   "source": "espncricinfo",
+   "source_name": "ESPNcricinfo",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.cricinfo.com/ci/content/story/1568334.html?ex_cid=OTC-RSS",
+   "title": "Jamieson matches Hadlee with 100th wicket but rain spoils Boxing Day",
+   "summary": "Only 29 overs were possible on the opening day in Melbourne to disappoint a huge crowd but the pitch is promising an interesting contest",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-26T06:38:23+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": [
+    "wicket"
+   ]
+  },
+  {
+   "id": "bf19a4cb6743793a0f4dd6ed2195710bb760a0c2",
+   "source": "bbc-football",
+   "source_name": "BBC Sport",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&at_campaign=rss",
+   "title": "Who am I? Plus today's other quizzes",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-26T06:27:25+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": []
+  },
+  {
+   "id": "49f8a90a0c967bc0516f506168e4a68978d1f030",
+   "source": "sportstar-cricket",
+   "source_name": "Sportstar",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://sportstar.thehindu.com/cricket/aus-vs-nz-3rd-test-day-1-live-score-boxing-day-update-australia-v-new-zealand-melbourne/article71858310.ece",
+   "title": "AUS vs NZ, 3rd Test Highlights: Australia 81/3 at Stumps as rain spoils start of Boxing Day match in Melbourne",
+   "summary": "AUS vs NZ: Catch all the highlights from Day 1 of the third Test between Australia and New Zealand, which is being played in Melbourne.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-26T06:25:42+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": []
+  },
+  {
+   "id": "8e57e2346d416a2813871795026d5b1e40584272",
+   "source": "bbc-football",
+   "source_name": "BBC Sport",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+   "title": "The reasons behind Liverpool's curious running stats",
+   "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-26T06:25:23+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": [
+    "premier league",
+    "liverpool"
+   ]
+  },
+  {
+   "id": "63a4f0989c25898c4991142e31f47c3278230186",
+   "source": "bbc-football",
+   "source_name": "BBC Sport",
+   "sport": "football",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+   "title": "Unlicensed betting sponsors to be banned from Premier League",
+   "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-26T06:07:10+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": [
+    "premier league"
+   ]
+  },
+  {
+   "id": "a872c4be7ff14c58fa1f66210ea3d79529c74176",
+   "source": "espncricinfo",
+   "source_name": "ESPNcricinfo",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.cricinfo.com/ci/content/story/1568344.html?ex_cid=OTC-RSS",
+   "title": "Renshaw hopeful for Sydney Test, Starc unsure amid hamstring recovery",
+   "summary": "Both players suffered hamstring issues in Adelaide and missed the Melbourne Test but the India tour will factor into decision-making, for Starc in particular",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-26T06:06:25+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": []
+  },
+  {
+   "id": "c7b158ca7d08ff32e492751896ebc0aa8a1a2949",
+   "source": "crictracker",
+   "source_name": "CricTracker",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.crictracker.com/cricket-news/kyle-jamieson-reaches-100-test-wickets-in-25-matches-equalling-sir-richard-hadlees-new-zealand-record-3153/",
+   "title": "Kyle Jamieson reaches 100 Test wickets in 25 matches, equalling Sir Richard Hadlee's New Zealand record",
+   "summary": "Kyle Jamieson dismissed Travis Head for 48 at the MCG on Boxing Day to become the joint-fastest New Zealander to 100 Test wickets, matching Sir Richard Hadlee's milestone.",
+   "summary_method": "feed",
+   "author": "pranav_ranjith",
+   "published_at": "2026-12-26T06:04:11+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": []
+  },
+  {
+   "id": "1fbbcb5bb8fd0087dc3f9b057b837e9f58ec3a2e",
+   "source": "sportstar-cricket",
+   "source_name": "Sportstar",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://sportstar.thehindu.com/cricket/womens-cricket/luus-wyngaard-replace-reyneke-marx-south-africa-squad-india-women-t20-series-updates/article71858430.ece",
+   "title": "India vs South Africa, Women’s T20I series: Luus, Wyngaard replace injured Reyneke, Marx",
+   "summary": "The series starts in Benoni on Saturday, with the second and third matches scheduled for December 29 and 30 in Potchefstroom.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-26T05:37:04+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": []
+  },
+  {
+   "id": "b7ecc9a903f6f806872f7a213797301b3d501586",
+   "source": "crictracker",
+   "source_name": "CricTracker",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.crictracker.com/cricket-news/michael-clarke-rings-alarm-bell-for-australia-ahead-of-india-tour-citing-batting-woes-against-spin-0797/",
+   "title": "Michael Clarke rings alarm bell for Australia ahead of India tour, citing batting woes against spin",
+   "summary": "Former Australia captain Michael Clarke has cautioned his country's batters ahead of the five-Test series in India, starting January 21, 2027, pointing to their recent struggles against spin bowling.",
+   "summary_method": "feed",
+   "author": "pranav_ranjith",
+   "published_at": "2026-12-26T05:22:11+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": []
+  },
+  {
+   "id": "c6d3e10a592aa45053d2ccbf6d7b58b98d8e3f0b",
+   "source": "crictracker",
+   "source_name": "CricTracker",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.crictracker.com/cricket-news/i-cant-accept-anyway-as-im-retained-says-jofra-archer-ruling-out-psl-move-8477/",
+   "title": "'I can't accept anyway, as I'm retained,' says Jofra Archer, ruling out PSL move",
+   "summary": "The England pacer has dismissed speculation about a Pakistan Super League offer following his retention by Rajasthan Royals for Rs 12.5 crore ahead of IPL 2027.",
+   "summary_method": "feed",
+   "author": "crictrackerstaff",
+   "published_at": "2026-12-26T05:18:23+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": []
+  },
+  {
+   "id": "bf1b0fa8a8282ecc1b6a8f8289e2785cc342bc44",
+   "source": "crictracker",
+   "source_name": "CricTracker",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.crictracker.com/cricket-news/hand-ishan-kishan-captaincy-kris-srikkanth-slams-shreyas-iyer-after-sri-lanka-t20i-series-win-5303/",
+   "title": "'Hand Ishan Kishan captaincy' - Kris Srikkanth slams Shreyas Iyer after Sri Lanka T20I series win",
+   "summary": "Former Indian cricketer Kris Srikkanth launched a scathing attack on Shreyas Iyer's batting form after India's 2-0 series win over Sri Lanka, calling for Ishan Kishan to take over the captaincy role.",
+   "summary_method": "feed",
+   "author": "vishal_jagtap",
+   "published_at": "2026-12-26T04:43:33+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": []
+  },
+  {
+   "id": "b41c3e938703917d55f726e6cdef7e5e88abc8c8",
+   "source": "sportstar-cricket",
+   "source_name": "Sportstar",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://sportstar.thehindu.com/cricket/womens-cricket/south-africa-women-vs-india-women-1st-t20i-2026-live-streaming-info-sa-w-v-ind-w-tv-channel-where-to-watch/article71858363.ece",
+   "title": "South Africa vs India 1st Women’s T20I 2026 LIVE Streaming info — When, where to watch SA-W v IND-W?",
+   "summary": "Read the live streaming and telecast details of the first T20I between South Africa Women and India Women, scheduled on December 26, 2026.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-26T03:47:44+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": []
+  },
+  {
+   "id": "74685cb6577a10904a10b5ef9a3a4cd015daccd7",
+   "source": "sportstar-cricket",
+   "source_name": "Sportstar",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://sportstar.thehindu.com/cricket/aus-vs-nz-kyle-jamieson-equals-richard-hadlee-new-zealand-fastest-100-test-wickets-mcg-boxing-day-test/article71858347.ece",
+   "title": "Kyle Jamieson matches Richard Hadlee as New Zealand’s fastest to 100 Test wickets",
+   "summary": "Kyle Jamieson claimed his 99th wicket by dismissing Australian debutant Jake Weatherald before removing Travis Head to complete 100 Test wickets in 25 matches.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-26T03:12:49+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": [
+    "wicket"
+   ]
+  },
+  {
+   "id": "d2b1a4e1d0e780218324fa5ee2c186b3b54e3d92",
+   "source": "espncricinfo",
+   "source_name": "ESPNcricinfo",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.cricinfo.com/ci/content/story/1568328.html?ex_cid=OTC-RSS",
+   "title": "Jamieson, Henry return as New Zealand opt to bowl on green tinged MCG pitch",
+   "summary": "Jamieson and Henry replace Duffy and Fisher while Australia make four changes with Weatherald, Cummins, Hazlewood and Murphy included",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-25T23:37:45+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": []
+  },
+  {
+   "id": "52f386af4be6fb0ed23a8551e5b99e988ffca4ba",
+   "source": "tennis-majors",
+   "source_name": "Tennis Majors",
+   "sport": "tennis",
+   "sports_ok": true,
+   "url": "https://www.tennismajors.com/atp/i-will-miss-australia-draper-delays-his-comeback-and-will-miss-a-fifth-grand-slam-in-a-row-868516.html",
+   "title": "“I will miss Australia”: Draper delays his comeback and will miss a fifth Grand Slam in a row",
+   "summary": "Out since August with a bone bruise in his left arm and now ranked No. 159, the 2025 Indian Wells champion was due to play qualifying in Melbourne. He will instead start his season in Europe in mid-to-late January, and insists he has not suffered a setback.",
+   "summary_method": "feed",
+   "author": "Michael Olivier",
+   "published_at": "2026-12-25T22:08:12+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": [
+    "qualifying",
+    "grand slam"
+   ]
+  },
+  {
+   "id": "1c4cedd494cb5ab8fa4007c3bd163425e2f20274",
+   "source": "tennis-majors",
+   "source_name": "Tennis Majors",
+   "sport": "tennis",
+   "sports_ok": true,
+   "url": "https://www.tennismajors.com/atp/my-knee-still-isnt-at-100-fonseca-pulls-out-of-brisbane-to-protect-his-australian-open-chances-868517.html",
+   "title": "“My knee still isn’t at 100%”: Fonseca pulls out of Brisbane to protect his Australian Open chances",
+   "summary": "Out since the Davis Cup in September, the 20-year-old Brazilian will not play the season-opening event in Brisbane (January 3-10). He says his left knee still limits his movement on court, and is aiming to be fit for Melbourne, where the main draw starts on January 17.",
+   "summary_method": "feed",
+   "author": "Michael Olivier",
+   "published_at": "2026-12-25T22:05:54+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": [
+    "australian open"
+   ]
+  },
+  {
+   "id": "7dcc38581a8018c74126cf0269986ed19fe5a7d0",
+   "source": "tennis-majors",
+   "source_name": "Tennis Majors",
+   "sport": "tennis",
+   "sports_ok": true,
+   "url": "https://www.tennismajors.com/wta-tour-news/i-still-havent-had-full-night-sleeps-saville-returns-for-australia-at-the-united-cup-nine-months-after-giving-birth-868512.html",
+   "title": "“I still haven’t had full night sleeps”: Saville returns for Australia at the United Cup, nine months after giving birth",
+   "summary": "The former world No. 20, who had her first child in March, is named in Team Australia's six-player squad for the United Cup in Sydney. It will be her first appearance for her country since the Paris 2024 Olympics, with Great Britain and France waiting in the group.",
+   "summary_method": "feed",
+   "author": "Tennis Majors and partners",
+   "published_at": "2026-12-25T21:58:16+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": []
+  },
+  {
+   "id": "29972d4430a464e052c57e6af49e5863741a72b8",
+   "source": "last-word-tennis",
+   "source_name": "Last Word On Tennis",
+   "sport": "tennis",
+   "sports_ok": true,
+   "url": "https://lastwordonsports.com/tennis/2026/12/25/joao-fonseca-injury-brisbane-australian-open/",
+   "title": "Joao Fonseca Injury Update: Brisbane Withdrawal and Australian Open News",
+   "summary": "Joao Fonseca has announced that he will miss the ATP 250 event in Brisbane as he continues to manage and recover from a knee issue that has affected him during the off-season. Just when it appeared that those problems were behind him, the Brazilian was dealt another setback with a knee issue that has disrupted much of his off-season schedule and further delayed his return to the court.",
+   "summary_method": "extract",
+   "author": "Zain Mustafa",
+   "published_at": "2026-12-25T20:38:35+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": [
+    "australian open"
+   ]
+  },
   {
    "id": "fc2b2e86ddd044c3d8fd486144689728f411101d",
    "source": "crictracker",
@@ -51,6 +406,24 @@
    "fetched_at": "2026-12-25T19:24:40.486946+00:00",
    "tags": [
     "soccer"
+   ]
+  },
+  {
+   "id": "242d448a3956d5e8daa343f310096a1b18ef6015",
+   "source": "tennis-majors",
+   "source_name": "Tennis Majors",
+   "sport": "tennis",
+   "sports_ok": true,
+   "url": "https://www.tennismajors.com/wta-tour-news/sabalenka-and-swiatek-reach-the-six-semi-finals-on-christmas-day-in-incheon-868507.html",
+   "title": "Sabalenka and Swiatek reach The Six semi-finals on Christmas Day in Incheon",
+   "summary": "On the opening day of the new women's exhibition in South Korea, Aryna Sabalenka swept past Naomi Osaka 6-3, 6-1 and Iga Swiatek came from a break down in both sets to beat Jasmine Paolini 6-4, 7-5. On Saturday they face Elena Rybakina and Mirra Andreeva, with $500,000 for Sunday's winner.",
+   "summary_method": "feed",
+   "author": "Michael Olivier",
+   "published_at": "2026-12-25T16:50:00+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": [
+    "swiatek",
+    "sabalenka"
    ]
   },
   {
@@ -239,6 +612,21 @@
    "author": "pranav_ranjith",
    "published_at": "2026-12-25T14:34:51+00:00",
    "fetched_at": "2026-12-25T19:24:40.486946+00:00",
+   "tags": []
+  },
+  {
+   "id": "2b2ce0d95894c86ac40a3bdbf2cde944f5fe9e98",
+   "source": "sportstar-cricket",
+   "source_name": "Sportstar",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://sportstar.thehindu.com/cricket/south-africa-vs-england-live-streaming-info-sa-eng-in-india-boxing-day-test/article71856811.ece",
+   "title": "South Africa vs England, 2nd Test Live streaming info: When, where to watch the Boxing Day Test?",
+   "summary": "SA vs ENG live streaming info: Know where you can watch the Boxing Day Test between South Africa and England at Centurion starting Saturday.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-25T14:18:55+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
    "tags": []
   },
   {
@@ -1039,6 +1427,23 @@
    "fetched_at": "2026-12-25T07:56:04.909371+00:00",
    "tags": [
     "pat cummins"
+   ]
+  },
+  {
+   "id": "bb16287fb081d4801a683ec697f49822b960d295",
+   "source": "bbc-cricket",
+   "source_name": "BBC Sport",
+   "sport": "cricket",
+   "sports_ok": true,
+   "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191?at_medium=RSS&at_campaign=rss",
+   "title": "Australia reach 81-3 against NZ before rain ruins day one - third Test scorecard",
+   "summary": "Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.",
+   "summary_method": "feed",
+   "author": null,
+   "published_at": "2026-12-25T00:00:00+00:00",
+   "fetched_at": "2026-12-26T07:39:13.742220+00:00",
+   "tags": [
+    "cricket"
    ]
   },
   {
@@ -67696,1004 +68101,6 @@
    "fetched_at": "2026-11-26T09:53:37.022969+00:00",
    "tags": [
     "midfielder"
-   ]
-  },
-  {
-   "id": "5c4bfd0d9533290ecb12081eaa5689fb440b2825",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/cq20x16zxxzeo?at_medium=RSS&at_campaign=rss",
-   "title": "Why KMI Panel frustrates referees too - and impacts their salary",
-   "summary": "For Premier League referees, the KMI Panel is more important than you might realise. It determines a significant portion of their salary.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T07:28:18+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": [
-    "premier league"
-   ]
-  },
-  {
-   "id": "62b0051e3bbf8245c4c561234a6aec9c2c5be368",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/cw99zxvyzj04o?at_medium=RSS&at_campaign=rss",
-   "title": "The Portuguese second-tier team hosting Celtic in Europe",
-   "summary": "Portuguese second-tier side Torreense host Celtic in the Europa League. But how did they end up here?",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T07:26:12+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": [
-    "europa league"
-   ]
-  },
-  {
-   "id": "94925a29a740cb2db3abddd8b8cd9561fde6730b",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/why-hardik-pandya-trade-to-rajasthan-royals-ipl-2027-fell-through/",
-   "title": "Why Hardik Pandya's trade to Rajasthan Royals ahead of IPL 2027 fell through",
-   "summary": "Mumbai Indians' insistence on including Jofra Archer in the swap deal proved to be the sticking point that ended talks between MI and Rajasthan Royals.",
-   "summary_method": "feed",
-   "author": "crictrackerstaff",
-   "published_at": "2026-11-26T07:25:06+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": []
-  },
-  {
-   "id": "99f0e4066dd7432b1d10254365b309838353404d",
-   "source": "bbc-tennis",
-   "source_name": "BBC Sport",
-   "sport": "tennis",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/tennis/articles/c6x29q88r9v5o?at_medium=RSS&at_campaign=rss",
-   "title": "Knee surgery rules Sinner out of Australian Open",
-   "summary": "Jannik Sinner is ruled out of the Australian Open in January following an operation on his knee.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T07:19:13+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": [
-    "australian open",
-    "jannik sinner"
-   ]
-  },
-  {
-   "id": "cd7aa288fb4a52ac4a2611cc8f8c507197d23121",
-   "source": "the-race",
-   "source_name": "The Race",
-   "sport": "f1",
-   "sports_ok": true,
-   "url": "https://www.the-race.com/formula-1/f1-drivers-face-highest-tyre-pressure-orders-yet-in-qatar/",
-   "title": "F1 drivers face highest tyre pressure orders yet in Qatar",
-   "summary": "Qatar brings the highest minimum front tyre pressures of 2026 - and the highest ever stipulated at the start of a race weekend",
-   "summary_method": "feed",
-   "author": "Jon Noble",
-   "published_at": "2026-11-26T07:17:49+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": []
-  },
-  {
-   "id": "803504b4642a57c556bf6f4533b1072bb46926ba",
-   "source": "espncricinfo",
-   "source_name": "ESPNcricinfo",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.cricinfo.com/ci/content/story/1564225.html?ex_cid=OTC-RSS",
-   "title": "Ireland to tour Pakistan for three ODIs ahead of World Cup qualifier",
-   "summary": "The three ODIs will be played on January 20, 22, and 24 at Gaddafi Stadium, and will be followed by a three-match one-day series between Ireland and Pakistan Shaheens",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T07:17:40+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": []
-  },
-  {
-   "id": "2b6e58d36168e0d72fd362adb30f73905670ff56",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/ireland-mens-cricket-team-set-for-historic-first-tour-of-pakistan-in-january-2027/",
-   "title": "Ireland Men's cricket team set for historic first tour of Pakistan in January 2027",
-   "summary": "Ireland Men will travel to Pakistan in January 2027 for six 50-over matches, with all games scheduled at Gaddafi Stadium in Lahore.",
-   "summary_method": "feed",
-   "author": "pr",
-   "published_at": "2026-11-26T06:58:26+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": [
-    "cricket"
-   ]
-  },
-  {
-   "id": "cb13b78f43d13781ad7506d30117153f9c187b54",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5125qgy9o?at_medium=RSS&at_campaign=rss",
-   "title": "Who am I? Plus today's other quizzes",
-   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T06:53:51+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": []
-  },
-  {
-   "id": "cb1008da80ea074523230fb4d8cb23711d126e82",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-previews/new-zealand-vs-india-2026-2nd-test-preview/",
-   "title": "New Zealand vs India 2026: 2nd Test preview",
-   "summary": "The winner of this contest strengthens their position in the race for the World Test Championship final.",
-   "summary_method": "feed",
-   "author": "chirayu_jain",
-   "published_at": "2026-11-26T06:49:51+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": []
-  },
-  {
-   "id": "222128e6642495a998435e827f07e5463f0fd659",
-   "source": "sportstar-cricket",
-   "source_name": "Sportstar",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://sportstar.thehindu.com/cricket/india-vs-new-zealand-second-test-dhruv-jurel-wicketkeeping-batting-fielding/article71745534.ece",
-   "title": "Not just a back-up wicket-keeper: Dhruv Jurel makes presence felt without gloves in hand",
-   "summary": "A wicketkeeper-batter by trade, he was initially seen as a long-term option behind the stumps. But Pant’s return following his recovery from a life-threatening road accident has meant that Jurel has increasingly been required to make his case as a specialist batter.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T06:47:47+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": [
-    "wicket",
-    "batter"
-   ]
-  },
-  {
-   "id": "98202547d4c9d42a0adf45737dca1c8e5c80e9a2",
-   "source": "sportstar-cricket",
-   "source_name": "Sportstar",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://sportstar.thehindu.com/cricket/morne-morkel-anshul-kamboj-gurnoor-brar-india-new-zealand-test/article71745205.ece",
-   "title": "‘Let’s give him a proper run’: Morne Morkel backs Anshul Kamboj after modest Test start",
-   "summary": "Morne Morkel has urged patience with Anshul Kamboj after his first two Tests, while acknowledging Gurnoor Brar’s growing case for selection against New Zealand.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T06:47:29+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": []
-  },
-  {
-   "id": "cd386213277580b0de01bbddb5f61e43fe113c2c",
-   "source": "sportstar-cricket",
-   "source_name": "Sportstar",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://sportstar.thehindu.com/cricket/rajasthan-vs-bengal-smat-2026-kit-bags-delay-wankhede/article71745481.ece",
-   "title": "Rajasthan vs Bengal, SMAT: Missing kit bags delay match start at Wankhede",
-   "summary": "Rajasthan’s Syed Mushtaq Ali Trophy match against Bengal started 15 minutes late at Wankhede after the team’s kit bags were held up in Mumbai traffic.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T06:33:23+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": []
-  },
-  {
-   "id": "77ef5db774b88a805cea148f5c8de7e44b077043",
-   "source": "espncricinfo",
-   "source_name": "ESPNcricinfo",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.cricinfo.com/ci/content/story/1564209.html?ex_cid=OTC-RSS",
-   "title": "Former TN captain B Aparajith announces retirement",
-   "summary": "The 32-year-old now wants to get into coaching, apart from broadcasting that he does in Tamil",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T06:23:16+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": []
-  },
-  {
-   "id": "93d33e4a73fc4ea7281039ae6cd971f34a159bbb",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6kgdrj9nxgdo?at_medium=RSS&at_campaign=rss",
-   "title": "'Laughing gas has ended careers' - so how common is it in football?",
-   "summary": "After Raheem Sterling's court case, BBC Sport looks at how common the use of nitrous oxide is among footballers.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T06:18:30+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": [
-    "football"
-   ]
-  },
-  {
-   "id": "4c4a74884c82ba04bb518f7e2a4781d2f3432ef4",
-   "source": "bbc-cricket",
-   "source_name": "BBC Sport",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cv0l34jzx0w4o?at_medium=RSS&at_campaign=rss",
-   "title": "Hundred adds semi-finals from 2027",
-   "summary": "An extra match will be added to The Hundred for the first time in 2027 with the introduction of four-team semi-finals.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T06:15:15+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": []
-  },
-  {
-   "id": "74da1865e53942ef70218d1d469b97a3524028ce",
-   "source": "sportstar-cricket",
-   "source_name": "Sportstar",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://sportstar.thehindu.com/cricket/ben-stokes-comments-sandpaper-gate-scandal-pat-cummins-usman-khawaja-ball-tampering/article71745395.ece",
-   "title": "Stokes on Sandpaper-gate: Its affecting people who don’t deserve to be affected",
-   "summary": "The scandal has resurfaced following claims by Usman Khawaja in his autobiography Sabr that every member of the Australian team was involved in ball-tampering in the 2018 Cape Town Test.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T06:10:19+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": []
-  },
-  {
-   "id": "19cc929e91225f27c524cdbce952af43f2373f7b",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/i-am-excited-to-bowl-against-australia-manav-suthar-looks-forward-to-bgt-2027/",
-   "title": "'I am excited to bowl against Australia' - Manav Suthar looks forward to BGT 2027",
-   "summary": "The 24-year-old left-arm spinner has taken 23 wickets in three Tests and is preparing for the five-match series starting January 2027.",
-   "summary_method": "feed",
-   "author": "adreejkumarmitra",
-   "published_at": "2026-11-26T06:09:38+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": []
-  },
-  {
-   "id": "83ea4bf0e75cc800f03a469e2cf9d51fce69c1da",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/cricket-news/former-tamil-nadu-captain-baba-aparajith-retires-from-cricket-at-32/",
-   "title": "Former Tamil Nadu captain Baba Aparajith retires from cricket at 32",
-   "summary": "The former Tamil Nadu captain ended a 15-year professional career spanning 102 first-class matches on November 25.",
-   "summary_method": "feed",
-   "author": "adreejkumarmitra",
-   "published_at": "2026-11-26T05:52:04+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": [
-    "cricket"
-   ]
-  },
-  {
-   "id": "98b37bee84909069d18e98dc7e012423ee7eba1a",
-   "source": "espncricinfo",
-   "source_name": "ESPNcricinfo",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.cricinfo.com/ci/content/story/1564211.html?ex_cid=OTC-RSS",
-   "title": "New Zealand and India hope Test cricket is in a giving mood at Hagley Oval",
-   "summary": "For New Zealand, it will be a toss up between Jacob Duffy and Matt Fisher, while India will have to find an answer to the questions around Ravindra Jadeja and Mohammed Siraj",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T05:39:44+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": [
-    "cricket"
-   ]
-  },
-  {
-   "id": "fbfa0121e6f432bd6cfb4be6628d1a9a4922152f",
-   "source": "crictracker",
-   "source_name": "CricTracker",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.crictracker.com/social-tracker-cricket/rishabh-pant-slams-54-off-21-balls-in-christchurch-during-impromptu-appearance-in-local-cricket-game-ahead-of-2nd-test-3581/",
-   "title": "Rishabh Pant slams 54 off 21 balls in Christchurch during impromptu appearance in local cricket game ahead of 2nd Test",
-   "summary": "The 29-year-old India wicketkeeper-batter joined local side Open House Swingers at Hagley Park, scoring 54 off 21 balls as his team beat The Chosen Ones by 16 runs.",
-   "summary_method": "feed",
-   "author": "adreejkumarmitra",
-   "published_at": "2026-11-26T05:09:29+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": [
-    "cricket",
-    "batter"
-   ]
-  },
-  {
-   "id": "4942b35782ff4cd7e9827fee243738b96f7a3a7f",
-   "source": "sportstar-cricket",
-   "source_name": "Sportstar",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://sportstar.thehindu.com/cricket/india-a-vs-sri-lanka-a-preview-asia-cup-rising-stars-semifinal/article71745254.ece",
-   "title": "Asia Cup Rising Stars semifinal: India A takes on unbeaten Sri Lanka A in Doha",
-   "summary": "India A faces unbeaten Sri Lanka A in the Asia Cup Rising Stars semifinal in Doha. Sooryavanshi’s 204, middle-order worries and head-to-head.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T05:00:49+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": []
-  },
-  {
-   "id": "743b4cc831d18d3d0316d11c23b1a36b7b688121",
-   "source": "espn-tennis",
-   "source_name": "ESPN",
-   "sport": "tennis",
-   "sports_ok": true,
-   "url": "https://www.espn.com/tennis/story/_/id/50599895/jannik-sinner-missing-2027-australian-open-rehab-knee",
-   "title": "No. 2 Sinner missing Australian Open to rehab knee",
-   "summary": "Jannik Sinner will miss the Australian Open next year while he recovers from recent right knee surgery.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T01:55:52+00:00",
-   "fetched_at": "2026-12-20T17:53:07.966586+00:00",
-   "tags": [
-    "australian open",
-    "jannik sinner"
-   ]
-  },
-  {
-   "id": "e3876a29120c34e1519ca3d2fb89f861736ccccb",
-   "source": "sportstar-cricket",
-   "source_name": "Sportstar",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://sportstar.thehindu.com/cricket/john-wright-jasprit-bumrah-discovery-mumbai-indians/article71741675.ece",
-   "title": "‘Who’s that bloke there?’: John Wright recalls the day he discovered Jasprit Bumrah",
-   "summary": "John Wright recalls spotting Jasprit Bumrah during the 2013 Syed Mushtaq Ali Trophy, Parthiv Patel’s recommendation and Sachin Tendulkar’s early assessment of the fast bowler.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T01:45:02+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": [
-    "bowler",
-    "bumrah"
-   ]
-  },
-  {
-   "id": "d05b519965a50d621b9b59a85224eb4c83100732",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6vg24l724l4o?at_medium=RSS&at_campaign=rss",
-   "title": "More ref frustration as Pochettino's chaotic start at Man Utd continues",
-   "summary": "What are the findings for Mauricio Pochettino after his first two matches as Manchester United manager?",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T00:24:48+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": [
-    "manchester united"
-   ]
-  },
-  {
-   "id": "9299efc2cdfa930635bcb078ac00d139bdfbebcf",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/cvrlg074ld74o?at_medium=RSS&at_campaign=rss",
-   "title": "Divots, howlers and bad decisions - dissecting Man Utd's draw in Lisbon",
-   "summary": "BBC Sport breaks down the chaos amid Manchester United's rollercoaster Champions League draw against Sporting in Lisbon.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T00:22:28+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": [
-    "champions league",
-    "manchester united"
-   ]
-  },
-  {
-   "id": "21a8afcfbc48482db246019ceaf33d97e7511eaa",
-   "source": "bbc-cricket",
-   "source_name": "BBC Sport",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242448?at_medium=RSS&at_campaign=rss",
-   "title": "Litchfield hits century as Thunder beat Strikers - WBBL scorecard",
-   "summary": "Latest scorecard from the Women's Big Bash League match between Sydney Thunder and Adelaide Strikers at North Sydney Oval.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T00:00:00+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": [
-    "big bash"
-   ]
-  },
-  {
-   "id": "d30164711838b79790588c075dbfa2e280c851fd",
-   "source": "bbc-cricket",
-   "source_name": "BBC Sport",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242119?at_medium=RSS&at_campaign=rss",
-   "title": "New Zealand v India - second Test scorecard",
-   "summary": "Latest scorecard from the second Test between New Zealand and India in Christchurch.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T00:00:00+00:00",
-   "fetched_at": "2026-11-26T22:29:56.551265+00:00",
-   "tags": []
-  },
-  {
-   "id": "a9fbdb81bc0abb2d7ec9c878daf79e7431ca6003",
-   "source": "bbc-cricket",
-   "source_name": "BBC Sport",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242449?at_medium=RSS&at_campaign=rss",
-   "title": "Perry leads Sixers past Stars - WBBL scorecard",
-   "summary": "Latest scorecard from the Women's Big Bash League match between Sydney Sixers and Melbourne Stars at North Sydney Oval.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-26T00:00:00+00:00",
-   "fetched_at": "2026-11-26T22:29:56.551265+00:00",
-   "tags": [
-    "big bash"
-   ]
-  },
-  {
-   "id": "fddc6f8c7345188a84804830e671c03b1de4dd34",
-   "source": "bbc-cricket",
-   "source_name": "BBC Sport",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/ckwy8gj013elo?at_medium=RSS&at_campaign=rss",
-   "title": "Motorcycle rider who took stunning cricket catch found",
-   "summary": "Mehran Khan amazed sports fans around the world when he caught a cricket ball while sitting on the back of a moving motorcycle.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T23:50:02+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": [
-    "cricket"
-   ]
-  },
-  {
-   "id": "a7d0226e6d4181420bee5a4110ea0cd98ed8468c",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/videos/cmqx527v3x19o?at_medium=RSS&at_campaign=rss",
-   "title": "How Isak and Wirtz are becoming Liverpool's 'big-game players'",
-   "summary": "Match of the Day's Stephen Warnock and Nedum Onuoha analyse the recent resurgence of Alexander Isak and Florian Wirtz for as they led Liverpool to victory against Club Brugge.debut seasons last year.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T23:38:42+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": [
-    "liverpool"
-   ]
-  },
-  {
-   "id": "20c7a248699e10fc1bf4a2e95339558040e80e03",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqm2l0gelkzxo?at_medium=RSS&at_campaign=rss",
-   "title": "'All coming together' - Isak repaying Liverpool faith",
-   "summary": "Alexander Isak's two goals against Club Brugge take his tally for the season to 10 as the striker continues to show why Liverpool last year paid £125m to bring him to the club.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T23:25:30+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": [
-    "striker",
-    "liverpool"
-   ]
-  },
-  {
-   "id": "87ce1152face3bd381204bf875dfb5bbb6656a96",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/videos/c6ly51452xe7o?at_medium=RSS&at_campaign=rss",
-   "title": "Fenerbahce squeeze past Shakhtar to seal back-to-back wins",
-   "summary": "Turkish side Fenerbahce defeat Shakhtar Donetsk in a close affair at Stamford Bridge to give their hopes of Champions League qualification a huge boost.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T23:16:18+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": [
-    "champions league"
-   ]
-  },
-  {
-   "id": "c2e614455ca9f05673b5238e02998267b25b0e97",
-   "source": "skysports-football",
-   "source_name": "Sky Sports",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.skysports.com/football/news/11095/13616618/man-utd-goalkeeper-senne-lammens-criticised-for-howler-in-sporting-draw-by-jamie-carragher",
-   "title": "Carra: Lammens confidence worrying but Poch will feel Man Utd were robbed",
-   "summary": "Jamie Carragher says Manchester United goalkeeper Senne Lammens' confidence is a cause for concern after his howler cost Mauricio Pochettino a first win since taking charge.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T23:10:00+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": [
-    "manchester united"
-   ]
-  },
-  {
-   "id": "757c3e66602501513e19fc10b8b8dd6b7e16e1ae",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/videos/c6j9mvjkkzymo?at_medium=RSS&at_campaign=rss",
-   "title": "Martinez secures Inter win against Stuttgart",
-   "summary": "Lautaro Martinez comes off the bench to score as Inter Milan beat Stuttgart and boost their chances of reaching the Champions League knockout stages.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T23:02:15+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": [
-    "champions league"
-   ]
-  },
-  {
-   "id": "84d76129096f7a2cacf49a1da70de5a1e1d849b2",
-   "source": "tennis-majors",
-   "source_name": "Tennis Majors",
-   "sport": "tennis",
-   "sports_ok": true,
-   "url": "https://www.tennismajors.com/others-news/davis-cup-news/berrettini-and-vavassori-send-italy-into-davis-cup-semi-finals-867889.html",
-   "title": "Berrettini and Vavassori send Italy into Davis Cup semi-finals",
-   "summary": "Matteo Berrettini and Andrea Vavassori won the deciding doubles against Korea in two tie-breaks, after Kwon Soon-woo had stunned Flavio Cobolli. Italy, chasing a fourth consecutive title, will face Czechia on Friday.",
-   "summary_method": "feed",
-   "author": "Tennis Majors and partners",
-   "published_at": "2026-11-25T22:54:53+00:00",
-   "fetched_at": "2026-11-26T09:53:37.022969+00:00",
-   "tags": []
-  },
-  {
-   "id": "623c0d9fbe61be502d8a0748c568b27909589c5f",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/videos/c6ly5145gg1do?at_medium=RSS&at_campaign=rss",
-   "title": "Lammens howler denies Man Utd victory against Sporting in incident-packed game",
-   "summary": "Goalkeeper Senne Lammens endures a topsy-turvy night as Manchester United draw with Sporting.controversial decisions.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T22:32:51+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": [
-    "manchester united"
-   ]
-  },
-  {
-   "id": "e0f08e6398ba59bf62bf9ddaf0e51208a00a1b90",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/videos/cwvg2832elr4o?at_medium=RSS&at_campaign=rss",
-   "title": "PSG held by Roma as in-form Malen scores again",
-   "summary": "Donyell Malen scores for the fourth Champions League game running as Roma ends Paris St-Germain's 100% start to the competition.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T22:27:14+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": [
-    "champions league"
-   ]
-  },
-  {
-   "id": "efac5200ffb5644212fd18098a8338d22a9741e3",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/videos/cq36gx1g10p6o?at_medium=RSS&at_campaign=rss",
-   "title": "Terrible Pavlovic own goal gifts Lille shock win against Bayern",
-   "summary": "Bayern Munich suffer their first defeat of the Champions League campaign as Lille find the net twice in three minutes in the second half, including a comical Aleksander Pavlovic own goal, to inflict a huge upset.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T22:24:57+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": [
-    "champions league",
-    "bayern munich"
-   ]
-  },
-  {
-   "id": "d0063c8eb10d9068d947a5c4ac78808a8e97b089",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/videos/cqvg28l0z8mro?at_medium=RSS&at_campaign=rss",
-   "title": "Isak scores twice as clinical Liverpool beat Brugge",
-   "summary": "Liverpool defeat Club Brugge in a clinical performance thanks to goals from Alexander Isak and Florian Wirtz, bouncing back after a defeat in their last Champions League match.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T22:12:19+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": [
-    "champions league",
-    "liverpool"
-   ]
-  },
-  {
-   "id": "dbfa0520773451a2c50ebc421049739962518260",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/videos/c6z74ljxjv2xo?at_medium=RSS&at_campaign=rss",
-   "title": "Gordon stars in comfortable Barca win over Sabah",
-   "summary": "Anthony Gordon scores Barcelona's opening two goals as they ease past Sabah with a 4-1 win in the Champions League.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T22:07:02+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": [
-    "champions league",
-    "barcelona"
-   ]
-  },
-  {
-   "id": "fbbb48e0b947a9adca6eb5cc4a43fa611acadf3f",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/videos/cmedqg06d8vwo?at_medium=RSS&at_campaign=rss",
-   "title": "Borussia Dortmund fight back to draw with Arsenal",
-   "summary": "Borussia Dortmund fight back from a goal behind to draw with Arsenal in the Champions League.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T22:05:57+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": [
-    "champions league",
-    "arsenal"
-   ]
-  },
-  {
-   "id": "69c59144b5497b3808a9e89f8421acb2e43d11d5",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/videos/c6r7g92p5k79o?at_medium=RSS&at_campaign=rss",
-   "title": "Blunt Villa beaten by late Galatasaray winner",
-   "summary": "Deniz Gul scores a late winner for Galatasaray as Aston Villa slip to successive Champions League defeats.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T22:05:53+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": [
-    "champions league"
-   ]
-  },
-  {
-   "id": "190625aa847f1ab44cdc6270a776be3da3c381e7",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/videos/cjy5xwygqg9do?at_medium=RSS&at_campaign=rss",
-   "title": "Cherki rescues point for Man City against Napoli",
-   "summary": "Rayan Cherki's late equaliser rescues a point for Manchester City at home to Napoli in the Champions League, who have now won just one of their past seven games in all competitions.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T22:05:49+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": [
-    "champions league",
-    "manchester city"
-   ]
-  },
-  {
-   "id": "4bbf78842ebf83bf793ed0999602783db0316e34",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/videos/c5evr0y83197o?at_medium=RSS&at_campaign=rss",
-   "title": "Real Madrid put in five-star second half to win against PSV",
-   "summary": "Jude Bellingham comes off the bench to score a stunning goal as Real Madrid come from behind to beat PSV Eindhoven and maintain their 100% record in the Champions League.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T22:05:45+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": [
-    "champions league",
-    "real madrid"
-   ]
-  },
-  {
-   "id": "e35eaef0fb93cc4015165410a0b4936cbfd9c0ad",
-   "source": "espncricinfo",
-   "source_name": "ESPNcricinfo",
-   "sport": "cricket",
-   "sports_ok": true,
-   "url": "https://www.cricinfo.com/ci/content/story/1564127.html?ex_cid=OTC-RSS",
-   "title": "Clayton shuts out the noise to average 74. Will it be enough?",
-   "summary": "Kurtis Patterson, meanwhile, helped NSW survive and admitted he \"felt close\" to a call-up earlier this year",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T22:03:37+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": []
-  },
-  {
-   "id": "3880cd0e2a4cf58ad1b44891bda27048fa109ff2",
-   "source": "skysports-football",
-   "source_name": "Sky Sports",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.skysports.com/football/sporting-lisbon-vs-manchester-united/report/577686",
-   "title": "Poch denied first Man Utd win by Lammens howler at Sporting",
-   "summary": "Mauricio Pochettino was denied a first victory as Manchester United head coach by a goalkeeping howler from Senne Lammens in an incident-packed 2-2 draw with Sporting in the Champions League as Youri Tielemans was sent off late on.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T22:00:00+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": [
-    "champions league",
-    "manchester united"
-   ]
-  },
-  {
-   "id": "43a1f9b64be97ef04745ded12fc582343a878ce3",
-   "source": "skysports-football",
-   "source_name": "Sky Sports",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.skysports.com/football/club-brugge-vs-liverpool/report/577679",
-   "title": "Isak and Wirtz power Liverpool to easy victory at Club Brugge",
-   "summary": "Liverpool recovered from their shock defeat to Fenerbahce in their last Champions League outing to beat Club Brugge 3-0 and improve their chances of a top-eight league phase finish.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T21:50:00+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": [
-    "champions league",
-    "liverpool"
-   ]
-  },
-  {
-   "id": "4d6e8e3a63f247ac4cd764e8ffeee82c45be1da6",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/cxzd9v7457nro?at_medium=RSS&at_campaign=rss",
-   "title": "Ferguson's Glentoran reign hits early turbulence",
-   "summary": "Duncan Ferguson's short tenure at Glentoran is already proving anything but straightforward with just one win so far and the former Everton striker now suspended for seven games.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T21:41:00+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": [
-    "striker"
-   ]
-  },
-  {
-   "id": "70e292e45f6bdade7b32e12ab7ae4269e9c9f4ed",
-   "source": "skysports-football",
-   "source_name": "Sky Sports",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.skysports.com/football/news/11095/13616560/liverpool-transfer-news-sidy-barhama-ndiaye-agrees-deal-to-sign-for-reds-paper-talk",
-   "title": "Papers: Liverpool agree deal to sign Senegal teenager Ndiaye",
-   "summary": "The top stories and transfer rumours from Thursday's newspapers",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T21:40:00+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": [
-    "liverpool"
-   ]
-  },
-  {
-   "id": "eb677671a243448da00400698cc56c6e0d6d46ac",
-   "source": "skysports-football",
-   "source_name": "Sky Sports",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.skysports.com/football/burnley-vs-birmingham-city/report/560699",
-   "title": "Burnley break winless home record as Birmingham win at Turf Moor",
-   "summary": "Burnley set a new record for the longest home run without a league win as Birmingham reaffirmed their Sky Bet Championship promotion credentials with a 2-0 victory at Turf Moor thanks to August Priske's strike and Jaydon Banel's own goal.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T21:35:00+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": []
-  },
-  {
-   "id": "108759a733f0d7da8ceb55ffb2cc7267938d9d01",
-   "source": "skysports-football",
-   "source_name": "Sky Sports",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.skysports.com/football/stoke-city-vs-millwall/report/560700",
-   "title": "In-form Stoke see off Millwall to make it five wins on the bounce",
-   "summary": "George Hirst bagged a brace as Stoke secured a fifth successive Championship win by beating Millwall 2-1 at the bet365 Stadium.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T21:35:00+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": []
-  },
-  {
-   "id": "4d9fc6373b9d60a3a6cc3d8a50182fa2564a69e5",
-   "source": "skysports-football",
-   "source_name": "Sky Sports",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.skysports.com/football/watford-vs-blackburn-rovers/report/560701",
-   "title": "Cantwell penalty steers Blackburn past Watford",
-   "summary": "New head coach Edward Iordanescu watched from the stands as Todd Cantwell's penalty condemned struggling Watford to a 1-0 defeat against resilient Blackburn.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T21:35:00+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": []
-  },
-  {
-   "id": "1ea94690803efe3c76ee9e7bc108024585f1ebd7",
-   "source": "skysports-football",
-   "source_name": "Sky Sports",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.skysports.com/football/bolton-wanderers-vs-west-bromwich-albion/report/560698",
-   "title": "West Brom battle to win at Bolton",
-   "summary": "Norwegian duo Aune Heggebo and Felix Horn Myhre scored the goals as West Brom boosted their promotion push with a 3-1 Sky Bet Championship win at Bolton.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T21:35:00+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": []
-  },
-  {
-   "id": "75277bbe78d5864af51a1e859991153798dccfbd",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/c65y10z8k59jo?at_medium=RSS&at_campaign=rss",
-   "title": "Regulator chief 'has stomach' to face Man City",
-   "summary": "The chair of English football's independent regulator tells MPs he \"has the stomach\" to take potential action against Manchester City.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T21:27:35+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": [
-    "football",
-    "manchester city"
-   ]
-  },
-  {
-   "id": "4344e8b2f6a84b87dc047451bdec1f5958d42365",
-   "source": "skysports-football",
-   "source_name": "Sky Sports",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.skysports.com/watch/video/13616555/porting-lisbon-vs-manchester-united-clinton-morrison-reacts-to-bizarre-bruno-fernandes-goal",
-   "title": "Strangest goal ever?! Morrison reacts to BIZARRE Bruno goal!",
-   "summary": "Clinton Morrison watches as Manchester United go 2-1 against Sporting Liston thanks to a bizarre goal from Bruno Fernandes.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T21:14:00+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": [
-    "manchester united"
-   ]
-  },
-  {
-   "id": "8483ddc93592834e60e8a695437c5654ea3fe672",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6n831jk3x4mo?at_medium=RSS&at_campaign=rss",
-   "title": "Liverpool mull Quansah return - Thursday's gossip",
-   "summary": "Liverpool consider return for Jarrell Quansah, Tottenham scout Vangelis Pavlidis and Paris St-Germain target Estevao Willian, plus more",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T20:57:48+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": [
-    "liverpool",
-    "tottenham"
-   ]
-  },
-  {
-   "id": "b67aba2ab485e3e0f20917d37494642f6f7afd31",
-   "source": "bbc-football",
-   "source_name": "BBC Sport",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.bbc.co.uk/sport/football/articles/ckzd9vqed5d7o?at_medium=RSS&at_campaign=rss",
-   "title": "EFL Trophy holders Luton face Palace U21s in last 32",
-   "summary": "EFL Trophy holders Luton Town will meet Crystal Palace Under-21s in the last 32 of the competition.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T20:55:13+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": []
-  },
-  {
-   "id": "3886136190e90446262f098ce82dc1aff373c48f",
-   "source": "skysports-football",
-   "source_name": "Sky Sports",
-   "sport": "football",
-   "sports_ok": true,
-   "url": "https://www.skysports.com/watch/video/13616547/sporing-lisbon-vs-manchester-united-clinton-morrison-reacts-to-double-penalty-drama",
-   "title": "'Where's he going?!' - Morrison reacts to Man Utd double penalty drama!",
-   "summary": "Clinton Morrison reacts to the two penalties in Manchester United's Champions League clash with Sporting Lisbon.",
-   "summary_method": "feed",
-   "author": null,
-   "published_at": "2026-11-25T20:43:00+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": [
-    "champions league",
-    "manchester united"
-   ]
-  },
-  {
-   "id": "a888cddb422663aab919cd3f064c5782c6cea614",
-   "source": "tennis-majors",
-   "source_name": "Tennis Majors",
-   "sport": "tennis",
-   "sports_ok": true,
-   "url": "https://www.tennismajors.com/others-news/davis-cup-news/kwon-stuns-cobolli-italy-and-korea-level-at-1-1-the-doubles-will-decide-867876.html",
-   "title": "Kwon stuns Cobolli, Italy and Korea level at 1-1: the doubles will decide",
-   "summary": "In Bologna, Lorenzo Musetti gave the three-time defending champions the lead against Hong Seong-chan before Kwon Soon-woo beat Flavio Cobolli in a final-set tie-break. The doubles will decide who faces Czechia in the semi-finals.",
-   "summary_method": "feed",
-   "author": "Michael Olivier",
-   "published_at": "2026-11-25T20:20:21+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": [
-    "tie-break"
-   ]
-  },
-  {
-   "id": "d7a0ce2ed0c907fc504c306fb31bcc3d5f699bd8",
-   "source": "tennis-majors",
-   "source_name": "Tennis Majors",
-   "sport": "tennis",
-   "sports_ok": true,
-   "url": "https://www.tennismajors.com/atp/i-think-i-am-innocent-zverev-stands-by-his-lequipe-words-not-too-concerned-by-patea-case-867863.html",
-   "title": "“I think I am innocent”: Zverev stands by his L’Équipe words, “not too concerned” by Patea case",
-   "summary": "Asked in Bologna about the civil action brought by his former partner Brenda Patea, the world No. 1 did not deny saying that his innocence had been proven, but disputed that it breached their 2024 settlement. It was the first time he spoke publicly about the case.",
-   "summary_method": "feed",
-   "author": "Cédric Rouquette",
-   "published_at": "2026-11-25T20:18:02+00:00",
-   "fetched_at": "2026-11-25T22:39:50.372068+00:00",
-   "tags": [
-    "zverev"
    ]
   }
  ]
